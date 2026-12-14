@@ -1,6 +1,6 @@
 {
 	"$comment": "由 scripts/sync-games.mjs 生成，请勿手改；要改数据请编辑 games.manual.json / awards.json 后重新运行 npm run sync:games",
-	"syncedAt": "2026-12-06T23:51:24.066Z",
+	"syncedAt": "2026-12-14T07:21:43.190Z",
 	"sources": {
 		"steam": "api",
 		"psn": "api"
@@ -458,9 +458,9 @@
 			},
 			"mcSlug": "apex-legends",
 			"playtime": {
-				"hours": 1063.9,
+				"hours": 1070.9,
 				"sources": {
-					"steam": 1047.4,
+					"steam": 1054.4,
 					"psn": 16.5
 				},
 				"shared": false
@@ -1757,7 +1757,7 @@
 			"awards": [],
 			"metacritic": {
 				"score": 88,
-				"reviews": 60,
+				"reviews": 61,
 				"platform": "PC",
 				"mustPlay": false,
 				"url": "https://www.metacritic.com/game/phantom-blade-zero/",

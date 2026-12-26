@@ -1,17 +1,95 @@
 ---
-// 项目封面的排版插画（首页工作经历和项目经历共用）
-import type { WorkItem } from '../../data/profile';
-interface Props { item: WorkItem; index: number }
-const { item, index } = Astro.props;
-const label = { reaper: 'MONSTER REAPER / 2026', npc: 'AI NPC / UE5 + LLM', movement: 'MOVEMENT & ABILITIES', rift: 'RIFT VANGUARD / 2025', text: 'PROJECT tEXt / 2021' }[item.art];
+import type { Lang, ProjectMedia } from '../../data/profile';
+
+interface Props {
+	media: ProjectMedia;
+	title: string;
+	lang: Lang;
+}
+
+const { media, title, lang } = Astro.props;
+const zh = lang === 'zh';
 ---
 
-<div class:list={['work-art', `${item.art}-art`]} aria-hidden="true">
-	<span class="art-label">{label}</span>
-	{item.art === 'reaper' && <span class="reaper-word">HIT.<br /><i>MOVE.</i><br />REPEAT.</span>}
-	{item.art === 'npc' && <div class="npc-orbit"><span>PERCEIVE</span><strong>NPC</strong><span>DECIDE → ACT</span></div>}
-	{item.art === 'movement' && <><div class="movement-lines"><i></i><i></i><i></i></div><span class="movement-word">FLOW<br />STATE.</span></>}
-	{item.art === 'rift' && <div class="rift-grid">{Array.from({ length: 15 }, (_, i) => <i class={[1, 6, 7, 12].includes(i) ? 'on' : ''}></i>)}<span class="rift-word">WAVE<br />AFTER<br />WAVE.</span></div>}
-	{item.art === 'text' && <span class="text-word">t<b>E</b><b>X</b>t<em>_</em></span>}
-	<span class="art-index">{String(index + 1).padStart(2, '0')}</span>
-</div>
+{media.type === 'image' ? (
+	<a class="project-media" href={media.src} target="_blank" rel="noreferrer" title={zh ? '查看原图' : 'View full image'}>
+		<img src={media.src} alt={media.alt[lang]} loading="lazy" decoding="async" />
+	</a>
+) : (
+	<div class="project-media">
+		<video controls playsinline preload="none" src={media.src} poster={media.poster} aria-label={zh ? title + ' 演示视频' : title + ' demo'}></video>
+		<button type="button" hidden aria-label={zh ? '播放' + title + '演示视频' : 'Play ' + title + ' demo'}>
+			<span class="play-label">
+				<svg width="12" height="14" viewBox="0 0 12 14" aria-hidden="true"><path fill="currentColor" d="M1 1L11 7L1 13Z" /></svg>
+				{zh ? '播放演示' : 'Play demo'}
+			</span>
+			<span class="duration">{media.duration}</span>
+		</button>
+		<a hidden href={media.source} target="_blank" rel="noreferrer">{zh ? '无法播放？查看原作品页 ↗' : 'Video unavailable. View the project ↗'}</a>
+	</div>
+)}
+
+<script>
+	const videos = document.querySelectorAll<HTMLVideoElement>('.project-media video');
+	for (const video of videos) {
+		const button = video.parentElement!.querySelector('button')!;
+		video.controls = false;
+		button.hidden = false;
+		const source = video.parentElement!.querySelector('a')!;
+		video.addEventListener('error', () => { source.hidden = false; });
+		video.addEventListener('playing', () => { source.hidden = true; });
+		button.addEventListener('click', () => {
+			button.hidden = true;
+			video.controls = true;
+			video.focus({ preventScroll: true });
+			video.play().catch((error) => {
+				if (error.name !== 'AbortError') source.hidden = false;
+			});
+		});
+		video.addEventListener('play', () => {
+			for (const other of videos) {
+				if (other !== video) other.pause();
+			}
+		});
+	}
+</script>
+
+<style>
+	.project-media {
+		position: relative;
+		display: block;
+		aspect-ratio: 16 / 9;
+		align-self: start;
+		background: #080a09;
+	}
+	.project-media img, .project-media video {
+		display: block;
+		width: 100%;
+		height: 100%;
+	}
+	.project-media img { object-fit: cover; cursor: zoom-in; }
+	.project-media button:not([hidden]) {
+		position: absolute;
+		inset: 0;
+		display: flex;
+		align-items: flex-end;
+		justify-content: space-between;
+		padding: clamp(10px, 1.2vw, 16px);
+		border: 0;
+		background: linear-gradient(transparent 55%, rgb(0 0 0 / 65%));
+		cursor: pointer;
+	}
+	.play-label {
+		display: inline-flex;
+		align-items: center;
+		gap: 7px;
+		padding: 8px 12px;
+		background: var(--folio-accent);
+		color: var(--folio-bg);
+		font-size: 12px;
+		font-weight: 700;
+	}
+	button:hover .play-label, button:focus-visible .play-label { background: var(--folio-text); }
+	.project-media a:not([hidden]) { display: block; margin-top: 8px; color: var(--folio-accent); font-size: 13px; }
+	.duration { background: rgb(0 0 0 / 70%); color: #fff; padding: 4px 7px; font: 12px Consolas, monospace; }
+</style>

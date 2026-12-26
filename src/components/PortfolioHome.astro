@@ -1,29 +1,27 @@
 ---
-// 首页 = 一份完整的履历，顺序与顶部导航一致：教育 → 工作 → 游戏 → 项目 → 博客。
-// 教育 / 工作 / 项目只在这里写一次；游戏和博客条目多，这里放精选，完整内容在各自页面。
+// 首页 = 一份完整的履历，顺序与顶部导航一致：教育 → 工作 → 项目 → 游戏 → 博客。
+// 游戏区展示游玩时长最长的六款，博客区展示精选文章。
 // 版式参考 chenlizhe.cn（左侧编号轨道 + 右侧卡片），配色沿用深色 + 荧光绿。
 import CameraLab from './CameraLab.astro';
 import GameCard from './games/GameCard.astro';
 import Section from './home/Section.astro';
 import WorkArt from './pages/WorkArt.astro';
 import WritingIndex from './pages/WritingIndex.astro';
-import { getGameCard, libraryStats } from '../data/gameCards';
-import { education, jobs, projects, works, RESUME_HREF, GITHUB_HREF } from '../data/profile';
+import { gameCards, libraryStats } from '../data/gameCards';
+import { education, jobs, projects, RESUME_HREF, GITHUB_HREF } from '../data/profile';
 
 const en = Astro.url.pathname.startsWith('/en');
 const lang = en ? 'en' : 'zh';
 const t = (zh: string, enText: string) => (en ? enText : zh);
 const localize = (path: string) => (en ? `/en${path}` : path);
-const featured = ['sekiro', 'monster-hunter-world', 'god-of-war-2018', 'apex-legends', 'the-witcher-3', 'it-takes-two'].map((slug) => getGameCard(slug)).filter((g) => g !== undefined);
+const mostPlayed = gameCards.slice(0, 6);
 const S = libraryStats;
 const pad = (n: number) => String(n).padStart(2, '0');
-const workTitle = (id: string) => works.find((w) => w.id === id)?.title[lang] ?? id;
-const VISIBLE_POINTS = 3;
 
 const stats = [
 	{ k: 'S1', label: t('工作经历', 'Studios'), value: pad(jobs.length), unit: t('段', '') },
-	{ k: 'S2', label: t('项目', 'Projects'), value: pad(projects.length), unit: t('个', '') },
-	{ k: 'S3', label: t('玩过', 'Games played'), value: String(S.games), unit: t('款', '') },
+	{ k: 'S2', label: t('项目经历', 'Projects'), value: pad(projects.length), unit: t('个', '') },
+	{ k: 'S3', label: t('玩过游戏', 'Games played'), value: String(S.games), unit: t('款', '') },
 	{ k: 'S4', label: t('设计拆解', 'Breakdowns'), value: String(S.written), unit: t('篇', '') },
 	{ k: 'S5', label: t('游玩时长', 'Hours played'), value: S.totalHours.toLocaleString('en-US'), unit: 'h' },
 ];
@@ -33,14 +31,14 @@ const stats = [
 	<!-- ============ HERO ============ -->
 	<section class="hero2" aria-labelledby="hero-heading">
 		<div class="hero2-copy">
-			<p class="hero2-tag"><span>P1</span>COMBAT · 3C · AI NPC</p>
+			<p class="hero2-tag"><span>P1</span>COMBAT · 3C</p>
 			<h1 id="hero-heading">DESIGN<br />THE <span>FEEL.</span></h1>
 			<p class="hero-statement">{t('战斗的手感，系统的生命力。', 'The weight of combat. The life in a system.')}</p>
-			<p class="hero-intro">{t('我是张文韬 Theo，战斗与技术策划。关注角色移动、技能机制，以及能够感知、决策与行动的 AI NPC。', 'I’m Wentao Zhang (Theo), a combat and technical designer exploring movement, abilities, and AI-driven characters.')}</p>
+			<p class="hero-intro">{t('我是张文韬，你也可以叫我Theo，想成为懂技术的战斗策划。', 'I’m Wentao Zhang. You can call me Theo. I want to be a combat designer with a strong technical foundation.')}</p>
 			<div class="hero2-actions">
 				<a class="folio-button primary" href={RESUME_HREF} download>{t('下载简历', 'Résumé')} <span aria-hidden="true">↓</span></a>
 				<a class="chip-btn" href="#experience">{t('工作经历', 'Experience')}</a>
-				<a class="chip-btn" href="/blog/game-breakdown/">{t('游戏库', 'Game library')}</a>
+				<a class="chip-btn" href="/blog/game-breakdown/">{t('游戏经历', 'Game history')}</a>
 				<a class="chip-btn" href={GITHUB_HREF} target="_blank" rel="noreferrer">GitHub ↗</a>
 			</div>
 		</div>
@@ -60,7 +58,7 @@ const stats = [
 	</section>
 
 	<!-- ============ 01 教育 ============ -->
-	<Section id="education" num={1} name={t('教育经历', 'Education')} code="EDU" title={t('教育经历', 'Education')} lead={t('北京大学市场营销本科，清华大学互动媒体硕士在读。', 'B.A. in Marketing at Peking University; now an M.S. student in interactive media at Tsinghua.')}>
+	<Section id="education" num={1} name={t('教育经历', 'Education')} code="EDU" title={t('教育经历', 'Education')}>
 		<div class="edu-grid">
 			{education.map((e, i) => (
 				<article class="log-card">
@@ -68,13 +66,10 @@ const stats = [
 					<div class="log-entry">
 						<div class="log-year"><strong>{e.start}</strong><span>{pad(i + 1)}</span></div>
 						<div class="log-main">
-							<p class="log-period">{e.period[lang]}</p>
+							<p class="log-period">{e.start} - {e.end}</p>
 							<h3>{e.school[lang]}</h3>
 							<p class="log-role">{e.degree[lang]}</p>
 							{e.notes[lang].length > 0 && <ul class="dash-list">{e.notes[lang].map((n) => <li>{n}</li>)}</ul>}
-							{e.projectIds && (
-								<p class="log-links">{t('在校项目', 'Projects here')}：{e.projectIds.map((id) => <a href={`#${id}`}>{workTitle(id)} ↓</a>)}</p>
-							)}
 						</div>
 					</div>
 				</article>
@@ -83,46 +78,75 @@ const stats = [
 	</Section>
 
 	<!-- ============ 02 工作 ============ -->
-	<Section id="experience" num={2} name={t('工作经历', 'Experience')} code="JOB" title={t('工作经历', 'Experience')} lead={t('两段全职策划经历：祖龙娱乐做战斗与移动，元绎娱乐做 AI NPC 的感知与行为系统。', 'Two full-time design roles: combat and movement at Archosaur Games, AI NPC perception and behavior at YuanYi Entertainment.')} alt>
+	<Section id="experience" num={2} name={t('工作经历', 'Experience')} code="JOB" title={t('工作经历', 'Experience')} alt>
 		<div class="log-card is-wide">
-			<div class="log-bar"><span>LOG B · {t('工作经历', 'EXPERIENCE')}</span><span>{jobs.map((j) => j.job!.org.en.split(' ')[0].toUpperCase()).join(' · ')}</span></div>
-			{jobs.map((w, i) => (
-				<article class="log-entry job-entry" id={w.id}>
-					<div class="log-year"><strong>{w.job!.start}</strong><span>{pad(i + 1)}</span></div>
+			<div class="log-bar"><span>LOG B · {t('工作经历', 'EXPERIENCE')}</span><span>{jobs.map((job) => job.org.en.split(' ')[0].toUpperCase()).join(' · ')}</span></div>
+			{jobs.map((job, i) => (
+				<article class="log-entry job-entry" id={job.id}>
+					<div class="log-year"><strong>{job.start}</strong><span>{pad(i + 1)}</span></div>
 					<div class="log-main">
-						<p class="log-period">{w.period}</p>
-						<h3>{w.job!.org[lang]}</h3>
-						<p class="log-role">{w.job!.position[lang]}{w.honor && <span class="honor-chip">★ {w.honor[lang]}</span>}</p>
-						<p class="job-project"><span>{t('项目', 'Project')}</span><strong>{w.title[lang]}</strong>{w.summary[lang]}</p>
-						<p class="job-scope"><span>{t('负责', 'Scope')}</span>{w.role[lang]}</p>
-						{w.points[lang].length > 0 && (
-							<ul class="dash-list">
-								{w.points[lang].slice(0, VISIBLE_POINTS).map((p) => <li>{p}</li>)}
-							</ul>
-						)}
-						{w.points[lang].length > VISIBLE_POINTS && (
-							<details class="more-points">
-								<summary>{t(`展开其余 ${w.points[lang].length - VISIBLE_POINTS} 条`, `Show ${w.points[lang].length - VISIBLE_POINTS} more`)}</summary>
-								<ul class="dash-list">{w.points[lang].slice(VISIBLE_POINTS).map((p) => <li>{p}</li>)}</ul>
-							</details>
-						)}
-						<p class="tag-row">{w.tags.split(' / ').map((tag) => <span>{tag}</span>)}</p>
+						<p class="log-period">{job.start} - {job.end ?? t('至今', 'Present')}</p>
+						<h3>{job.org[lang]} · <span>{en ? job.project : `《${job.project}》项目`}</span></h3>
+						<p class="log-role">{job.position[lang]}</p>
+						<p class="job-project" lang="zh-CN">{job.summary}</p>
+						<ul class="dash-list" lang="zh-CN">
+							{job.points.map(([title, body]) => <li><strong>{title}</strong>{body}</li>)}
+						</ul>
 					</div>
-					<div class="job-art"><WorkArt item={w} index={i} /></div>
 				</article>
 			))}
 		</div>
 	</Section>
 
-	<!-- ============ 03 游戏 ============ -->
+	<!-- ============ 03 项目 ============ -->
+	<Section id="projects" num={3} name={t('项目经历', 'Projects')} code="PRJ" title={t('项目经历', 'Projects')} lead={t('训练营和课程中参与的游戏项目。', 'Game projects from training camps and courses.')}>
+		<div class="module-list">
+			{projects.map(({ id, title, period, details }, i) => (
+				<article class="module" id={id}>
+					<div class:list={['module-bar', { 'is-compact': !details }]}>
+						{details ? (
+							<span><em>MODULE {pad(i + 1)}</em>{title[lang]}</span>
+						) : (
+							<h3><em>MODULE {pad(i + 1)}</em>{title[lang]}</h3>
+						)}
+						<span>{details && <>{details.kind[lang]} · </>}{period}</span>
+					</div>
+					{details && (
+						<div class="module-body">
+							<WorkArt media={details.media} title={title[lang]} lang={lang} />
+							<div class="module-text">
+								<h3>{title[lang]}</h3>
+								<p class="module-context">
+									{details.media.type === 'video' ? (
+										<a href={details.media.source} target="_blank" rel="noreferrer" title={t('查看原作品页', 'View original project page')}>
+											{details.context[lang]} <span aria-hidden="true">↗</span>
+										</a>
+									) : details.context[lang]}
+								</p>
+								<p class="module-summary">{details.summary[lang]}</p>
+								<dl class="module-facts">
+									<div><dt>{t('我的职责', 'My role')}</dt><dd>{details.role[lang]}</dd></div>
+									{details.honor && <div><dt>{t('荣誉', 'Recognition')}</dt><dd class="is-honor">★ {details.honor[lang]}</dd></div>}
+								</dl>
+								<p class="tag-row">{details.tags.split(' / ').map((tag) => <span>{tag}</span>)}</p>
+							</div>
+						</div>
+					)}
+				</article>
+			))}
+		</div>
+	</Section>
+
+	<!-- ============ 04 游戏 ============ -->
 	<Section
 		id="games"
-		num={3}
+		num={4}
 		name={t('游戏经历', 'Games')}
 		code="PLAY"
 		title={t('游戏经历', 'Games')}
 		lead={t(`玩过 ${S.games} 款，其中 ${S.written} 款写了设计拆解。卡片上是我的游玩时长、Metacritic 评分和 TGA / 金摇杆奖项。`, `${S.games} games played, ${S.written} written up as design breakdowns (in Chinese), with my playtime, Metacritic scores and TGA / Golden Joystick awards.`)}
-		link={{ href: '/blog/game-breakdown/', label: t(`进入游戏库 · ${S.games} 款`, `Open the game library · ${S.games}`) }}
+		link={{ href: '/blog/game-breakdown/', label: t(`查看游戏经历 · ${S.games} 款`, `View game history · ${S.games}`) }}
+		alt
 	>
 		<dl class="mini-stats">
 			<div><dt>HOURS</dt><dd>{S.totalHours.toLocaleString('en-US')}</dd></div>
@@ -131,31 +155,7 @@ const stats = [
 			<div><dt>AVG MC</dt><dd>{S.avgMc ?? '—'}</dd></div>
 		</dl>
 		<div class="studies-cards">
-			{featured.map((game, index) => <GameCard game={game} index={index} compact english={en} />)}
-		</div>
-	</Section>
-
-	<!-- ============ 04 项目 ============ -->
-	<Section id="projects" num={4} name={t('项目经历', 'Projects')} code="PRJ" title={t('项目经历', 'Projects')} lead={t('训练营和课程中参与的游戏项目。', 'Game projects from training camps and courses.')} alt>
-		<div class="module-list">
-			{projects.map((w, i) => (
-				<article class="module" id={w.id}>
-					<div class="module-bar"><span><em>MODULE {pad(i + 1)}</em>{w.title[lang]}</span><span>{w.kind[lang]} · {w.period}</span></div>
-					<div class="module-body">
-						<WorkArt item={w} index={i} />
-						<div class="module-text">
-							<h3>{w.title[lang]}</h3>
-							<p class="module-context">{w.context[lang]}</p>
-							<p class="module-summary">{w.summary[lang]}</p>
-							<dl class="module-facts">
-								<div><dt>{t('我的职责', 'My role')}</dt><dd>{w.role[lang]}</dd></div>
-								{w.honor && <div><dt>{t('荣誉', 'Recognition')}</dt><dd class="is-honor">★ {w.honor[lang]}</dd></div>}
-							</dl>
-							<p class="tag-row">{w.tags.split(' / ').map((tag) => <span>{tag}</span>)}</p>
-						</div>
-					</div>
-				</article>
-			))}
+			{mostPlayed.map((game, index) => <GameCard game={game} index={index} compact english={en} />)}
 		</div>
 	</Section>
 

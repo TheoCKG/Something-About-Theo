@@ -1,4 +1,4 @@
-// 站点结构：顶部导航按履历顺序 教育 → 工作 → 游戏 → 项目 → 博客。
+// 站点结构：顶部导航按履历顺序 教育 → 工作 → 项目 → 游戏 → 博客。
 //   教育 / 工作 / 项目：内容不多，完整写在首页对应区块（/#education、/#experience、/#projects），不另开页面
 //   游戏 /blog/game-breakdown   玩过的游戏 + 设计拆解（条目多，独立页面）
 //   博客 /blog                  拆解以外的文字：设计笔记、测评、影评（独立页面）
@@ -24,14 +24,14 @@ export interface NavItem {
 }
 
 export const NAV: NavItem[] = [
-	{ zh: '教育', en: 'Education', anchor: 'education' },
-	{ zh: '工作', en: 'Experience', anchor: 'experience' },
-	{ zh: '游戏', en: 'Games', href: '/blog/game-breakdown', match: (p) => p.startsWith('/blog/game-breakdown'), zhOnly: true, spy: 'games' },
-	{ zh: '项目', en: 'Projects', anchor: 'projects' },
+	{ zh: '教育经历', en: 'Education', anchor: 'education' },
+	{ zh: '工作经历', en: 'Experience', anchor: 'experience' },
+	{ zh: '项目经历', en: 'Projects', anchor: 'projects' },
+	{ zh: '游戏经历', en: 'Games', href: '/blog/game-breakdown', match: (p) => p.startsWith('/blog/game-breakdown'), zhOnly: true, spy: 'games' },
 	{ zh: '博客', en: 'Blog', href: '/blog', match: (p) => p.startsWith('/blog') && !p.startsWith('/blog/game-breakdown'), spy: 'blog' },
 ];
 
-// 博客：按目录归类（“游戏拆解”不在这里，它属于游戏库）
+// 博客：按目录归类（“游戏拆解”不在这里，它属于游戏经历）
 export const WRITING_TYPES: { dir: string; zh: string; en: string }[] = [
 	{ dir: 'blog/study-notes', zh: '设计笔记', en: 'Design notes' },
 	{ dir: 'blog/game-appreciation', zh: '游戏测评', en: 'Game reviews' },

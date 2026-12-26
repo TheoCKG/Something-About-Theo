@@ -29,7 +29,6 @@ const searchText = [game.game, game.titleEn, game.articleTitle, game.category, g
 	data-slug={game.slug}
 	data-category={game.category ?? ''}
 	data-written={game.written ? '1' : '0'}
-	data-index={index}
 	data-mc={game.mc?.score ?? -1}
 	data-hours={game.hours ?? -1}
 	data-awards={game.awards.length * 10 + game.grandAwards.length * 100}
@@ -37,7 +36,7 @@ const searchText = [game.game, game.titleEn, game.articleTitle, game.category, g
 	data-awarded={game.awards.length > 0 ? '1' : '0'}
 	data-search={searchText}
 >
-	<Tag href={game.href ?? undefined} tabindex={game.href ? undefined : 0} aria-label={game.articleTitle ? `${game.game}：${game.articleTitle}` : `${game.game}（${english ? 'not yet written' : '待拆解'}）`}>
+	<Tag href={game.href ?? undefined} aria-describedby={compact ? undefined : 'awards-' + game.slug} tabindex={game.href ? undefined : 0} aria-label={game.articleTitle ? `${game.game}：${game.articleTitle}` : `${game.game}（${english ? 'not yet written' : '待拆解'}）`}>
 		<div class="gw-frame">
 			{game.cover ? (
 				<img class="gw-cover" src={game.cover} alt={`${game.titleEn} 封面`} width="600" height="900" loading={index < 8 ? 'eager' : 'lazy'} decoding="async" />
@@ -64,17 +63,17 @@ const searchText = [game.game, game.titleEn, game.articleTitle, game.category, g
 			</div>
 
 			{!compact && (
-				<div class="gw-reveal" aria-hidden="true">
-					{game.summary ? <p class="gw-summary">{game.summary}</p> : <p class="gw-summary is-muted">{english ? 'Played, not written up yet.' : '玩过，还没写拆解。'}</p>}
-					{shown.length > 0 && (
+				<div class="gw-reveal" id={'awards-' + game.slug} aria-hidden="true">
+					{shown.length > 0 ? (
 						<ul>
 							{shown.map((a) => (
 								<li class:list={[a.grand && 'is-grand']}><b class={`show-${a.show}`}>{AWARD_LABEL[a.show]}</b><span>{a.year} · {awardText(a)}</span></li>
 							))}
 							{more > 0 && <li class="gw-more">另有 {more} 项</li>}
 						</ul>
+					) : (
+						<p>{english ? 'No awards recorded' : '暂无获奖记录'}</p>
 					)}
-					{game.href && <p class="gw-read">{game.written ? (english ? 'Read the study ↗' : '阅读拆解 ↗') : english ? 'Read ↗' : '阅读文章 ↗'}</p>}
 				</div>
 			)}
 		</div>
@@ -183,7 +182,7 @@ const searchText = [game.game, game.titleEn, game.articleTitle, game.category, g
 	.gw-frame { position: relative; aspect-ratio: 2 / 3; overflow: hidden; background: #161915; isolation: isolate; outline: 1px solid #ffffff14; outline-offset: -1px; transition: outline-color .2s, box-shadow .3s; }
 	.gw-cover { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .45s cubic-bezier(.2, .8, .2, 1), filter .3s; }
 	.gw-card:hover .gw-cover { transform: scale(1.045); }
-	.gw-frame::after { content: ''; position: absolute; inset: 0; z-index: 2; background: linear-gradient(180deg, #000a 0%, transparent 22%, transparent 48%, #000d 82%, #000 100%); pointer-events: none; }
+	.gw-frame::after { content: ''; position: absolute; inset: 0; z-index: 2; background: linear-gradient(180deg, #000a 0%, transparent 22%, transparent 48%, #000d 82%, #000 100%); pointer-events: none; transition: opacity .25s; }
 
 	/* 无封面：排版海报兜底 */
 	.gw-poster { display: flex; flex-direction: column; justify-content: center; gap: 10px; padding: 22px 18px; background: radial-gradient(120% 80% at 0% 0%, color-mix(in srgb, var(--hue) 38%, transparent), transparent 60%), repeating-linear-gradient(135deg, #ffffff06 0 2px, transparent 2px 10px), #11130f; }
@@ -223,7 +222,7 @@ const searchText = [game.game, game.titleEn, game.articleTitle, game.category, g
 	.gw-card:is(:hover, :focus-within) .gw-corners { opacity: 1; inset: 7px; }
 
 	/* 顶部：MC + 绶带 */
-	.gw-top { position: absolute; z-index: 7; top: 10px; left: 10px; right: 10px; display: flex; justify-content: space-between; align-items: flex-start; gap: 6px; transform: translateZ(30px); }
+	.gw-top { position: absolute; z-index: 7; top: 10px; left: 10px; right: 10px; display: flex; justify-content: space-between; align-items: flex-start; gap: 6px; transform: translateZ(30px); transition: opacity .25s; }
 	.gw-ribbon { padding: 5px 8px; background: linear-gradient(135deg, #ffe48f, #f6c453 45%, #b07a1c); color: #2a1a02; font: 700 10px/1.2 'Bahnschrift', 'Microsoft YaHei', sans-serif; letter-spacing: .04em; white-space: nowrap; clip-path: polygon(0 0, 100% 0, 100% 100%, 8px 100%, 0 calc(100% - 8px)); box-shadow: 0 6px 18px #f6c45355; }
 
 	/* 底部标题 */
@@ -232,18 +231,33 @@ const searchText = [game.game, game.titleEn, game.articleTitle, game.category, g
 	.gw-caption h2 { margin: 5px 0 4px !important; font-size: clamp(17px, 1.45vw, 22px); font-weight: 800; line-height: 1.25; letter-spacing: -.02em; color: #fff; text-shadow: 0 2px 12px #000c; }
 	.gw-en { font-size: 11px; color: #d2d6cc; opacity: .8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
-	/* 悬停揭示 */
-	.gw-reveal { position: absolute; z-index: 8; inset: auto 0 0 0; padding: 54px 14px 14px; display: flex; flex-direction: column; gap: 10px; background: linear-gradient(180deg, transparent, #070807ee 26%, #070807); transform: translateY(101%); transition: transform .35s cubic-bezier(.2, .8, .2, 1); }
+	/* 展开奖项时撤掉标题的底色，避免两层渐变遮住封面。 */
+	@media (width > 700px), (hover: hover) {
+		.gw-card:not(.is-compact):is(:hover, :focus-within) .gw-frame::after,
+		.gw-card:not(.is-compact):is(:hover, :focus-within) .gw-top { opacity: 0; pointer-events: none; }
+	}
+	.gw-reveal {
+		position: absolute;
+		z-index: 8;
+		inset: auto 0 0;
+		--fade: 42px;
+		padding: calc(var(--fade) + 2px) 14px 16px;
+		background: linear-gradient(transparent, rgb(7 10 9 / 60%) var(--fade), rgb(7 10 9 / 74%));
+		color: #f4f5f0;
+		font-size: 12px;
+		line-height: 1.5;
+		text-shadow: 0 1px 3px #000c;
+		transform: translateY(101%);
+		transition: transform .35s cubic-bezier(.2, .8, .2, 1);
+	}
 	.gw-card:is(:hover, :focus-within) .gw-reveal { transform: translateY(0); }
 	.gw-card:is(:hover, :focus-within) .gw-caption { opacity: 0; transform: translateY(-12px); }
-	.gw-summary { font-size: 12.5px; line-height: 1.7; color: #e6e3da; }
 	.gw-reveal ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 5px; }
-	.gw-reveal li { display: flex; gap: 7px; align-items: baseline; font-size: 11px; line-height: 1.45; color: #b8bdb1; }
-	.gw-reveal li span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+	.gw-reveal li { display: flex; gap: 7px; align-items: baseline; }
+	.gw-reveal li span { overflow-wrap: anywhere; }
 	.gw-reveal li.is-grand span { color: var(--gold); font-weight: 700; }
-	.gw-reveal li b { flex: none; min-width: 40px; text-align: center; padding: 1px 4px; font: 700 9.5px/1.5 'Bahnschrift', 'Microsoft YaHei', sans-serif; }
-	.gw-more { color: #858b7e !important; padding-left: 47px; }
-	.gw-read { font: 11px 'Consolas', monospace; letter-spacing: .08em; color: var(--hue); }
+	.gw-reveal li b { flex: none; min-width: 40px; text-align: center; text-shadow: none; padding: 1px 4px; font: 700 9.5px/1.5 'Bahnschrift', 'Microsoft YaHei', sans-serif; }
+	.gw-more { color: #d7dbd2; padding-left: 47px; font-size: 11px; }
 
 	/* 卡片下方数据条 */
 	.gw-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 10px 2px 0; }
@@ -268,7 +282,6 @@ const searchText = [game.game, game.titleEn, game.articleTitle, game.category, g
 	.is-unwritten .gw-cover { filter: saturate(.55) brightness(.85); }
 	.is-unwritten:is(:hover, :focus-within) .gw-cover { filter: none; }
 	.is-unwritten > div { cursor: default; }
-	.gw-summary.is-muted { color: #8d9586; }
 	.gw-card:hover .gw-frame { box-shadow: 0 24px 50px -18px #000, 0 0 0 1px color-mix(in srgb, var(--hue) 55%, transparent); }
 	.tier-grand:hover .gw-frame { box-shadow: 0 24px 60px -16px #000, 0 0 46px -10px #f6c45399; }
 	.gw-card > :is(a, div):focus-visible { outline: 2px solid var(--hue); outline-offset: 6px; }
@@ -279,6 +292,10 @@ const searchText = [game.game, game.titleEn, game.articleTitle, game.category, g
 
 	/* 紧凑版（首页） */
 	.is-compact .gw-caption h2 { font-size: 16px; }
+	.is-compact .gw-top, .is-compact .gw-meta { flex-wrap: wrap; gap: 4px; }
+	.is-compact .gw-top { top: 7px; left: 7px; right: 7px; }
+	.is-compact .gw-ribbon { margin-left: auto; font-size: 9px; padding: 4px 6px; }
+	.is-compact .gw-hours { gap: 4px; }
 	.is-compact .gw-meta { padding-top: 8px; }
 	.is-compact .gw-hours strong { font-size: 17px; }
 
@@ -288,13 +305,23 @@ const searchText = [game.game, game.titleEn, game.articleTitle, game.category, g
 		.gw-en { font-size: 10px; }
 		.gw-top { top: 7px; left: 7px; right: 7px; }
 		.gw-ribbon { font-size: 9px; padding: 4px 6px; }
-		.gw-reveal { display: none; }
-		.gw-card:is(:hover, :focus-within) .gw-caption { opacity: 1; transform: none; }
+		.is-compact:is(:hover, :focus-within) .gw-caption { opacity: 1; transform: none; }
 		.gw-hours strong { font-size: 17px; }
 		.chip { font-size: 9px; padding: 2px 4px; }
 	}
+	@media (max-width: 700px) and (hover: none) {
+		.gw-reveal { display: none; }
+		.gw-card:is(:hover, :focus-within) .gw-caption { opacity: 1; transform: none; }
+	}
+	@media (max-width: 700px) and (hover: hover) {
+		.gw-reveal { --fade: 20px; padding: 22px 8px 8px; font-size: 11px; line-height: 1.35; }
+		.gw-reveal ul { gap: 3px; }
+		.gw-reveal li { gap: 4px; }
+		.gw-reveal li b { min-width: 34px; }
+		.gw-more { padding-left: 38px; }
+	}
 	@media (prefers-reduced-motion: reduce) {
-		.gw-card > :is(a, div), .gw-cover, .gw-reveal, .gw-caption { transition: none; }
+		.gw-card > :is(a, div), .gw-cover, .gw-frame::after, .gw-top, .gw-reveal, .gw-caption { transition: none; }
 		.tier-grand .gw-frame::before { animation: none; }
 	}
 </style>

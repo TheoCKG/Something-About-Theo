@@ -112,11 +112,14 @@ const extraCards: GameCard[] = games
 		hourSources: s.playtime?.sources ?? {},
 		sharedPlaytime: !!s.playtime?.shared,
 		...derive(s.awards ?? []),
-	}))
-	.sort((a, b) => (b.hours ?? 0) - (a.hours ?? 0));
+	}));
 
-/** 默认顺序：先已拆解（按文章目录顺序），再待拆解（按时长） */
-export const gameCards: GameCard[] = [...writtenCards, ...extraCards];
+export const gameCategories = [...new Set(breakdowns.map((b) => b.category))];
+
+/** 首页和游戏经历共用时长降序，未记录时长的排在最后。 */
+export const gameCards: GameCard[] = [...writtenCards, ...extraCards].sort(
+	(a, b) => (b.hours ?? -1) - (a.hours ?? -1),
+);
 
 export const getGameCard = (slug: string) => gameCards.find((g) => g.slug === slug);
 

@@ -1,11 +1,10 @@
 ---
-// 游戏库：玩过的所有游戏（已拆解的可点进文章，待拆解的只展示数据）+ 档案统计 + 筛选/排序/搜索。
+// 游戏经历：玩过的所有游戏（已拆解的可点进文章，待拆解的只展示数据）+ 档案统计 + 筛选/排序/搜索。
 import GameCard from './GameCard.astro';
-import { gameCards, syncedAt } from '../../data/gameCards';
+import { gameCards, gameCategories, syncedAt } from '../../data/gameCards';
 
 const written = gameCards.filter((g) => g.written);
 const unwritten = gameCards.filter((g) => !g.written);
-const categories = [...new Set(written.map((g) => g.category as string))];
 const scored = gameCards.filter((g) => g.mc?.score != null);
 const avgMc = scored.length ? Math.round(scored.reduce((s, g) => s + (g.mc!.score as number), 0) / scored.length) : null;
 const grandGames = gameCards.filter((g) => g.tier === 'grand');
@@ -33,7 +32,7 @@ const statusTabs = [
 <game-wall class="game-wall not-content">
 	<header class="gw-hero">
 		<div class="gw-hero-copy">
-			<p class="gw-kicker"><span></span> PLAYER FILE / GAME LIBRARY</p>
+			<p class="gw-kicker"><span></span> PLAYER FILE / GAME HISTORY</p>
 			<h1>玩过，<br />然后<span>拆开。</span></h1>
 			<p class="gw-lead">这里是我玩过的 {gameCards.length} 款游戏，其中 {written.length} 款写了设计拆解，点卡片进入；其余 {unwritten.length} 款来自 Steam / PlayStation 的游玩记录，标为“待拆解”。卡片上是我的游玩时长、Metacritic 媒体评分，以及它在 TGA 和金摇杆拿过的奖。</p>
 		</div>
@@ -55,7 +54,6 @@ const statusTabs = [
 				<label class="gw-sort">
 					<span>排序</span>
 					<select aria-label="排序方式">
-						<option value="index">默认</option>
 						<option value="hours">游玩时长</option>
 						<option value="awards">奖项</option>
 						<option value="mc">MC 评分</option>
@@ -71,7 +69,7 @@ const statusTabs = [
 		<div class="gw-filters" aria-label="按拆解方向筛选">
 			<span class="gw-filter-label">拆解方向</span>
 			<button type="button" data-filter="" aria-pressed="true">不限</button>
-			{categories.map((c) => <button type="button" data-filter={c} aria-pressed="false">{c}<span>{written.filter((g) => g.category === c).length}</span></button>)}
+			{gameCategories.map((c) => <button type="button" data-filter={c} aria-pressed="false">{c}<span>{written.filter((g) => g.category === c).length}</span></button>)}
 			<button type="button" class="gw-toggle" data-awarded aria-pressed="false">只看获奖<span>{gameCards.filter((g) => g.awards.length).length}</span></button>
 		</div>
 	</div>
@@ -110,11 +108,12 @@ const statusTabs = [
 			const input = this.querySelector<HTMLInputElement>('input[type="search"]')!;
 			const count = this.querySelector<HTMLElement>('[data-count]')!;
 			const empty = this.querySelector<HTMLElement>('.gw-empty')!;
-			const initial = { status: 'all', category: '', awarded: false, sort: 'index', q: '' };
+			const initial = { status: 'all', category: '', awarded: false, sort: 'hours', q: '' };
 			const state = { ...initial };
 
 			// 记住上次的筛选，从文章返回时不丢
 			try { Object.assign(state, JSON.parse(sessionStorage.getItem('gw:state2') ?? '{}')); } catch {}
+			if (state.sort === 'index') state.sort = initial.sort; // 沿用旧会话中的其他筛选条件
 			input.value = state.q;
 			select.value = state.sort;
 
@@ -134,9 +133,8 @@ const statusTabs = [
 					c.hidden = !show;
 					if (show) visible++;
 				}
-				const sorted = [...cards].sort((a, b) =>
-					state.sort === 'index' ? num(a, 'index') - num(b, 'index')
-						: num(b, state.sort) - num(a, state.sort) || num(a, 'index') - num(b, 'index'));
+				const sorted = state.sort === 'hours' ? cards
+					: [...cards].sort((a, b) => num(b, state.sort) - num(a, state.sort));
 				const reorder = () => sorted.forEach((c) => grid.appendChild(c));
 				if (animate && 'startViewTransition' in document && !matchMedia('(prefers-reduced-motion: reduce)').matches && visible <= 60) {
 					cards.forEach((c, i) => (c.style.viewTransitionName = c.hidden ? '' : `gw-${i}`));

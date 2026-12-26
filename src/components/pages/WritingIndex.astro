@@ -1,5 +1,5 @@
 ---
-// 博客页（/blog）与首页博客区块：拆解以外的所有文字，按类型分组；空的分组不显示。游戏拆解归“游戏库”，这里只放一个入口。
+// 博客页（/blog）与首页博客区块：拆解以外的所有文字，按类型分组；空的分组不显示。游戏拆解归“游戏经历”，这里只放一个入口。
 import { getCollection } from 'astro:content';
 import Section from '../home/Section.astro';
 import { WRITING_TYPES, isEnglishPath } from '../../data/site';
@@ -28,9 +28,9 @@ const written = gameCards.filter((g) => g.written).length;
 	</div>
 ) : (
 	<div class="landing not-content">
-		<Section num={5} name={en ? 'Blog' : '博客'} code="LOG" title={en ? 'Blog' : '博客'} headingLevel="h1" lead={en ? 'Design notes and essays (in Chinese). Game breakdowns are filed by game in the game library.' : '设计笔记与随笔。游戏拆解按游戏归档在游戏库里。'}>
+		<Section num={5} name={en ? 'Blog' : '博客'} code="LOG" title={en ? 'Blog' : '博客'} headingLevel="h1" lead={en ? 'Design notes and essays (in Chinese). Find game breakdowns under Game History.' : '设计笔记与随笔。游戏拆解收录在「游戏经历」中。'}>
 			<a class="writing-promo" href="/blog/game-breakdown/">
-				<span class="folio-kicker">{en ? 'GAME LIBRARY · 中文' : '游戏库'}</span>
+				<span class="folio-kicker">{en ? 'GAME HISTORY · 中文' : '游戏经历'}</span>
 				<strong>{en ? `${written} game breakdowns` : `${written} 篇游戏拆解`}</strong>
 				<span>{en ? 'Filed by game, with playtime, Metacritic scores and awards' : '按游戏归档，附游玩时长、Metacritic 评分与获奖记录'} ↗</span>
 			</a>

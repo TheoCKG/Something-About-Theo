@@ -25,7 +25,6 @@ html:has(.portfolio-shell), body:has(.portfolio-shell) { background: #0d0f0e; }
 .portfolio-shell ::selection { background: var(--folio-accent); color: var(--folio-bg); }
 .folio-header { max-width: 1440px; margin: auto; padding: 26px 48px; display: flex; align-items: center; gap: 30px; border-bottom: 1px solid var(--folio-line); }
 .folio-logo { display: inline-flex; gap: 12px; align-items: center; font-size: 22px; font-weight: 800; letter-spacing: -1px; }
-.folio-logo-mark { display: grid; place-items: center; width: 30px; height: 30px; color: var(--folio-bg); background: var(--folio-accent); font-size: 25px; clip-path: polygon(0 0,100% 0,100% 70%,70% 100%,0 100%); }
 .folio-header nav { display: flex; gap: 28px; margin-left: auto; font-size: 13px; }
 .folio-header nav a { color: #babeb4; padding-block: 8px; }
 .folio-header nav a:hover, .folio-header nav a[aria-current='page'] { color: var(--folio-accent); }
@@ -42,7 +41,7 @@ html:has(.portfolio-shell), body:has(.portfolio-shell) { background: #0d0f0e; }
 .hero-copy h1 { font-family: 'Impact','Bahnschrift Condensed','Arial Narrow',sans-serif; font-size: clamp(68px,8.8vw,126px); font-weight: 800; line-height: .94; letter-spacing: -3px; margin: 25px 0 27px; color: var(--folio-text); }
 .hero-copy h1 span { color: var(--folio-accent); }
 .hero-statement { font-size: clamp(20px,2.2vw,29px); letter-spacing: -.6px; font-weight: 700; }
-.hero-intro { max-width: 420px; color: var(--folio-muted); font-size: 14px; line-height: 1.9; margin-top: 17px; }
+.hero-intro { max-width: 420px; text-wrap: balance; color: var(--folio-muted); font-size: 14px; line-height: 1.9; margin-top: 17px; }
 .folio-actions { display: flex; align-items: center; gap: 28px; margin-top: 30px; }
 .folio-button { display: inline-flex; justify-content: space-between; align-items: center; gap: 30px; padding: 15px 20px; font-size: 13px; font-weight: 700; border: 1px solid var(--folio-accent); transition: background .2s, color .2s; }
 .folio-button.primary { background: var(--folio-accent); color: var(--folio-bg); }
@@ -378,7 +377,7 @@ html:has(.portfolio-shell), body:has(.portfolio-shell) { background: #0d0f0e; }
 .is-article .page-head { border-bottom: 0; padding-bottom: 8px; margin-bottom: 0; }
 .is-article .page-head { border-bottom: 0; padding-bottom: 8px; margin-bottom: 0; }
 
-/* ===================== 2026-11 第三轮：履历顺序 教育 → 工作 → 游戏 → 项目 → 博客 =====================
+/* ===================== 2026-11 第三轮：履历顺序 教育 → 工作 → 项目 → 游戏 → 博客 =====================
    版式参考 chenlizhe.cn：吸顶导航、左侧编号轨道、日志卡片时间线、MODULE 项目卡、药丸按钮；配色沿用深色 + 荧光绿 */
 
 .portfolio-shell { --hdr: 64px; --folio-panel-2: #121512; }
@@ -460,31 +459,18 @@ html:has(.portfolio-shell), body:has(.portfolio-shell) { background: #0d0f0e; }
 .log-bar > span:first-child { padding: 3px 8px; background: #1e2617; color: var(--folio-accent); }
 .log-entry { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 24px; padding: 28px 24px; scroll-margin-top: calc(var(--hdr) + 20px); }
 .log-entry + .log-entry { border-top: 1px dashed var(--folio-line); }
-.log-year strong { display: block; font: 700 34px/1 'Bahnschrift', 'DIN Alternate', sans-serif; letter-spacing: -1px; color: var(--folio-text); }
+.log-year strong { display: block; font: 700 28px/1 'Bahnschrift', 'DIN Alternate', sans-serif; letter-spacing: -1px; color: var(--folio-text); }
 .log-year span { display: block; margin-top: 8px; font: 10px 'Consolas', monospace; color: #6f7769; }
-.log-period { font: 11px 'Consolas', 'Microsoft YaHei', monospace; letter-spacing: .5px; color: #8d9586; }
+.log-period { font: 12px 'Consolas', 'Microsoft YaHei', monospace; letter-spacing: .5px; color: #8d9586; }
 .log-main h3 { margin-top: 6px !important; font-size: 22px; font-weight: 800; letter-spacing: -.02em; color: var(--folio-text); }
 .log-role { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 6px !important; font-size: 14px; color: var(--folio-accent); }
-.honor-chip { padding: 2px 8px; border: 1px solid #5a4a1f; font-size: 11px; color: #f6c453; }
 .dash-list { list-style: none; margin: 16px 0 0 !important; padding: 0 !important; display: grid; gap: 10px; }
 .dash-list li { position: relative; padding-left: 22px; font-size: 14px; line-height: 1.85; color: #c1c6ba; }
 .dash-list li::before { content: '—'; position: absolute; left: 0; color: var(--folio-accent); }
-.log-links { margin-top: 16px !important; font-size: 13px; color: var(--folio-muted); }
-.log-links a { margin-left: 6px; color: var(--folio-accent); }
-.log-links a:hover { text-decoration: underline; }
-.job-entry { grid-template-columns: 92px minmax(0, 1fr) minmax(0, 290px); }
 .job-entry:target { background: #161b12; }
-.job-art { position: sticky; top: calc(var(--hdr) + 24px); align-self: start; }
-.job-art .work-art { height: 230px; }
 .job-project { margin-top: 18px !important; font-size: 14px; line-height: 1.8; color: #d3d7cc; }
-.job-project span, .job-scope span { display: inline-block; margin-right: 10px; padding: 0 6px; border: 1px solid var(--folio-line); font: 10px/18px 'Consolas', 'Microsoft YaHei', monospace; letter-spacing: 1px; color: #7f8778; vertical-align: 2px; }
-.job-project strong { margin-right: 8px; color: var(--folio-text); }
-.job-scope { margin-top: 8px !important; font-size: 13px; line-height: 1.8; color: var(--folio-muted); }
-.more-points summary { display: inline-block; margin-top: 12px; font: 12px 'Consolas', 'Microsoft YaHei', monospace; color: var(--folio-accent); cursor: pointer; list-style: none; }
-.more-points summary::-webkit-details-marker { display: none; }
-.more-points summary::before { content: '+ '; }
-.more-points[open] summary::before { content: '− '; }
-.more-points .dash-list { margin-top: 10px !important; }
+.job-entry h3 span { display: inline-block; }
+.job-entry .dash-list strong { color: var(--folio-text); }
 .tag-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px !important; }
 .tag-row span { padding: 4px 8px; background: #1a1e19; font: 10px 'Consolas', monospace; letter-spacing: 1px; color: #9da98b; }
 
@@ -503,7 +489,13 @@ html:has(.portfolio-shell), body:has(.portfolio-shell) { background: #0d0f0e; }
 .module-bar em { margin-right: 10px; padding: 3px 8px; background: #1e2617; font-style: normal; color: var(--folio-accent); }
 .module-bar > span:first-child { color: var(--folio-text); }
 .module-body { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 32px; padding: 20px; }
-.module-body .work-art { height: auto; aspect-ratio: 16 / 10; }
+.module-bar.is-compact { border-bottom: 0; padding-block: 18px; }
+.module-bar h3 { display: flex; align-items: center; color: var(--folio-text); font: 700 18px 'Microsoft YaHei', sans-serif; letter-spacing: 0; }
+.module-bar h3 em { font: 10px 'Consolas', monospace; letter-spacing: 1.2px; }
+/* 卡片聚焦空中斩击，点击图片可打开完整游戏画面。 */
+#monster-reaper .project-media { overflow: clip; }
+#monster-reaper .project-media img { transform: scale(1.55); transform-origin: 82% 72%; }
+.module-context a span, .module-context a:hover { color: var(--folio-accent); }
 .module-text h3 { font-size: 28px; font-weight: 800; letter-spacing: -.03em; color: var(--folio-text); }
 .module-context { margin-top: 8px !important; font: 12px 'Consolas', 'Microsoft YaHei', monospace; color: #9da98b; }
 .module-summary { margin-top: 14px !important; font-size: 15px; line-height: 1.85; color: #d3d7cc; }
@@ -525,7 +517,9 @@ html:has(.portfolio-shell), body:has(.portfolio-shell) { background: #0d0f0e; }
 	.hero2 { grid-template-columns: 1fr; gap: 40px; padding-top: 44px; }
 	.player-card { max-width: 640px; }
 	.job-entry { grid-template-columns: 80px minmax(0, 1fr); }
-	.job-art { position: static; grid-column: 2; max-width: 420px; }
+}
+@media (800px < width <= 920px) {
+	.folio-header:lang(en) nav a { padding-inline: 4px; gap: 4px; }
 }
 @media (max-width:800px) {
 	.portfolio-shell { --hdr: 0px; }
@@ -544,7 +538,6 @@ html:has(.portfolio-shell), body:has(.portfolio-shell) { background: #0d0f0e; }
 	.log-year { display: flex; align-items: baseline; gap: 10px; }
 	.log-year strong { font-size: 26px; }
 	.log-year span { margin: 0; }
-	.job-art { display: none; }
 	.module-body { grid-template-columns: 1fr; gap: 18px; padding: 14px; }
 	.module-text h3 { font-size: 24px; }
 	.mini-stats { display: grid; grid-template-columns: repeat(2, 1fr); }
@@ -557,8 +550,17 @@ html:has(.portfolio-shell), body:has(.portfolio-shell) { background: #0d0f0e; }
 	.stat-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 	.stat-strip > div:nth-child(3) { border-top: 1px solid var(--folio-line); }
 	.stat-strip > div:nth-child(5) { grid-column: 1 / -1; }
-	.module-bar { flex-direction: column; align-items: flex-start; gap: 6px; }
+	.log-card.is-wide .log-bar { flex-wrap: wrap; gap: 8px; letter-spacing: .5px; }
+	.job-entry h3 { font-size: clamp(18px, 5.7vw, 22px); }
+	.module-bar { flex-direction: column; align-items: flex-start; gap: 8px; }
+	.module-facts > div { grid-template-columns: 64px minmax(0, 1fr); gap: 10px; }
 	.sec-head :is(h1, h2) { font-size: 34px; }
+}
+@media (max-width:390px) {
+	.folio-header:lang(en) nav a { padding-inline: 2px; gap: 3px; font-size: 11px; }
+}
+@media (max-width:350px) {
+	.folio-header nav a { padding-inline: 2px; }
 }
 /* 裂隙奇兵插画：文字放在网格左侧，不再溢出画框 */
 .rift-art .rift-grid { width: 44%; }

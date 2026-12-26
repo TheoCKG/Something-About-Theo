@@ -1,5 +1,5 @@
 ---
-// 全站外框。导航按履历顺序：教育 → 工作 → 游戏 → 项目 → 博客（见 src/data/site.ts）。
+// 全站外框。导航按履历顺序：教育 → 工作 → 项目 → 游戏 → 博客（见 src/data/site.ts）。
 // 教育 / 工作 / 项目是首页锚点，游戏 / 博客是独立页面；落地页自己负责标题区，普通文章页由这里统一输出面包屑 + 标题。
 import '../../styles/portfolio.css';
 import GameArticleHeader from '../games/GameArticleHeader.astro';
@@ -23,14 +23,14 @@ const localize = (href: string) => (isEnglish ? `/en${href}/` : `${href}/`);
 const title = route?.entry?.data?.title ?? '';
 const description = route?.entry?.data?.description ?? '';
 const t = (zh: string, en: string) => (isEnglish ? en : zh);
-// 语言切换：游戏库和拆解只有中文，切英文时回英文首页
+// 语言切换：游戏经历和拆解只有中文，切英文时回英文首页
 const switchHref = isEnglish ? (path === '/' ? '/' : `${path}/`) : path === '/' || path.startsWith('/blog/') ? '/en/' : `/en${path}/`;
 ---
 
 <div class="portfolio-shell">
 	<div class="folio-progress" aria-hidden="true"></div>
 	<header class="folio-header not-content">
-		<a class="folio-logo" href={homeHref} aria-label={t('Theo 首页', 'Theo home')}><span class="folio-logo-mark" aria-hidden="true">t</span>THEO.</a>
+		<a class="folio-logo" href={homeHref} aria-label={t('Theo 首页', 'Theo home')}><img src="/favicon.svg" width="30" height="30" alt="" />THEO</a>
 		<nav aria-label={t('主导航', 'Main navigation')}>
 			{NAV.map((item, i) => (
 				<a href={navHref(item)} data-spy={isHome ? item.anchor ?? item.spy : undefined} aria-current={item.match?.(path) ? 'page' : undefined}>
@@ -42,7 +42,7 @@ const switchHref = isEnglish ? (path === '/' ? '/' : `${path}/`) : path === '/' 
 	</header>
 
 	<main id="_top" class:list={['folio-main', !landing && 'is-article']}>
-		{isBreakdown && <a class="article-breadcrumb" href="/blog/game-breakdown/">← {t('游戏库', 'Game library')}</a>}
+		{isBreakdown && <a class="article-breadcrumb" href="/blog/game-breakdown/">← {t('游戏经历', 'Game history')}</a>}
 		{game && <GameArticleHeader game={game} />}
 		{!landing && !isBreakdown && (
 			<header class="page-head not-content">

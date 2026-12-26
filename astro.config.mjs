@@ -1,6 +1,6 @@
 // @ts-check
 // 【文件作用】Astro 项目的主配置文件，控制整个网站的构建行为、集成插件和 Starlight 主题设置。
-// 站点栏目结构见 src/data/site.ts：首页（教育 / 工作 / 项目）、游戏库 /blog/game-breakdown、博客 /blog。
+// 站点栏目结构见 src/data/site.ts：首页（教育 / 工作 / 项目）、游戏经历 /blog/game-breakdown、博客 /blog。
 
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
@@ -75,7 +75,7 @@ export default defineConfig({
 
 			// 页面不显示侧边栏，这里只用于 Starlight 生成页面索引
 			sidebar: [
-				{ label: '游戏库', autogenerate: { directory: 'blog/game-breakdown' } },
+				{ label: '游戏经历', autogenerate: { directory: 'blog/game-breakdown' } },
 				{ label: '博客', autogenerate: { directory: 'blog/study-notes' } },
 			],
 		}),

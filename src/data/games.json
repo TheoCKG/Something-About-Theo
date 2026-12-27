@@ -1,6 +1,6 @@
 {
 	"$comment": "由 scripts/sync-games.mjs 生成，请勿手改；要改数据请编辑 games.manual.json / awards.json 后重新运行 npm run sync:games",
-	"syncedAt": "2026-12-14T07:21:43.190Z",
+	"syncedAt": "2026-12-27T21:50:07.268Z",
 	"sources": {
 		"steam": "api",
 		"psn": "api"
@@ -3375,6 +3375,27 @@
 				"shared": false
 			},
 			"cover": "/media/covers/g-cities-skylines.jpg",
+			"article": null
+		},
+		{
+			"slug": "g-all-passengers-buckle-up-demo",
+			"titleEn": "ALL PASSENGERS BUCKLE UP Demo",
+			"nameZh": null,
+			"year": null,
+			"steam": [
+				5734740
+			],
+			"awards": [],
+			"metacritic": null,
+			"mcSlug": null,
+			"playtime": {
+				"hours": 3.6,
+				"sources": {
+					"steam": 3.6
+				},
+				"shared": false
+			},
+			"cover": "/media/covers/g-all-passengers-buckle-up-demo.jpg",
 			"article": null
 		},
 		{

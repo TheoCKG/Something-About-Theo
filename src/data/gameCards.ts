@@ -1,4 +1,3 @@
-// 游戏卡片数据：已拆解的游戏 = 文章元数据（breakdowns.ts）+ 同步结果；待拆解的游戏只来自同步结果（Steam/PSN 自动发现）。
 import { breakdowns } from './breakdowns';
 import synced from './games.json';
 
@@ -44,7 +43,6 @@ export interface GameCard {
 
 interface SyncedGame {
 	slug: string;
-	written?: boolean;
 	titleEn: string;
 	nameZh?: string | null;
 	year: number | null;
@@ -56,7 +54,9 @@ interface SyncedGame {
 }
 
 const games = synced.games as SyncedGame[];
-const bySlug = new Map(games.map((g) => [g.slug, g]));
+const articleByGame = new Map(
+	breakdowns.flatMap((article) => article.games.map((slug) => [slug, article] as const)),
+);
 
 export const AWARD_LABEL: Record<AwardShow, string> = { TGA: 'TGA', GJ: '金摇杆' };
 export const AWARD_FULL: Record<AwardShow, string> = { TGA: 'The Game Awards', GJ: 'Golden Joystick Awards' };
@@ -73,55 +73,27 @@ const derive = (awards: Award[]) => {
 	};
 };
 
-const writtenCards: GameCard[] = breakdowns.map((b) => {
-	const s = bySlug.get(b.slug);
+// 游戏档案和时长独立于文章，撤下拆解不会移除游戏。
+export const gameCards: GameCard[] = games.map((s) => {
+	const article = articleByGame.get(s.slug);
 	return {
-		slug: b.slug,
-		written: true,
-		game: b.game,
-		titleEn: s?.titleEn ?? b.game,
-		articleTitle: b.title,
-		category: b.category,
-		summary: b.summary,
-		year: s?.year ?? null,
-		href: `/blog/game-breakdown/${b.slug}/`,
-		cover: s?.cover ?? null,
-		mc: s?.metacritic?.score != null ? s.metacritic : null,
-		hours: s?.playtime?.hours ?? null,
-		hourSources: s?.playtime?.sources ?? {},
-		sharedPlaytime: !!s?.playtime?.shared,
-		...derive(s?.awards ?? []),
-	};
-});
-
-const extraCards: GameCard[] = games
-	.filter((g) => g.written === false)
-	.map((s) => ({
 		slug: s.slug,
-		written: false,
+		written: !!article,
 		game: s.nameZh ?? s.titleEn,
 		titleEn: s.titleEn,
-		articleTitle: null,
-		category: null,
-		summary: null,
+		articleTitle: article?.title ?? null,
+		category: article?.category ?? null,
+		summary: article?.summary ?? null,
 		year: s.year,
-		href: s.article ? `/${s.article.replace(/^\/|\/$/g, '')}/` : null,
+		href: article?.href ?? (s.article ? '/' + s.article.replace(/^\/|\/$/g, '') + '/' : null),
 		cover: s.cover,
 		mc: s.metacritic?.score != null ? s.metacritic : null,
 		hours: s.playtime?.hours ?? null,
 		hourSources: s.playtime?.sources ?? {},
 		sharedPlaytime: !!s.playtime?.shared,
 		...derive(s.awards ?? []),
-	}));
-
-export const gameCategories = [...new Set(breakdowns.map((b) => b.category))];
-
-/** 首页和游戏经历共用时长降序，未记录时长的排在最后。 */
-export const gameCards: GameCard[] = [...writtenCards, ...extraCards].sort(
-	(a, b) => (b.hours ?? -1) - (a.hours ?? -1),
-);
-
-export const getGameCard = (slug: string) => gameCards.find((g) => g.slug === slug);
+	};
+}).sort((a, b) => (b.hours ?? -1) - (a.hours ?? -1));
 
 export const syncedAt: string = synced.syncedAt;
 
@@ -138,6 +110,9 @@ export const CATEGORY_HUE: Record<string, string> = {
 	射击与团队: '#d7ff3f',
 	协作与独立体验: '#c8a2ff',
 };
+export const gameCategories = Object.keys(CATEGORY_HUE).filter((category) =>
+	breakdowns.some((article) => article.category === category)
+);
 export const UNWRITTEN_HUE = '#9aa292';
 
 export const sourceLabel: Record<string, string> = { steam: 'Steam', psn: 'PlayStation', manual: '手动记录' };
@@ -156,7 +131,7 @@ export const libraryStats = (() => {
 	const scored = gameCards.filter((g) => g.mc?.score != null);
 	return {
 		games: gameCards.length,
-		written: gameCards.filter((g) => g.written).length,
+		studies: breakdowns.length,
 		timed: timed.length,
 		totalHours: Math.round(totalHours),
 		goty: gameCards.filter((g) => g.tier === 'grand').length,

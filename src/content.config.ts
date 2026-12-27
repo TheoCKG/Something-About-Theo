@@ -3,6 +3,7 @@
 
 // defineCollection：Astro 的工具函数，用于定义一个内容集合（规定加载方式 + 数据校验规则）
 import { defineCollection } from 'astro:content';
+import { z } from 'astro/zod';
 // docsLoader：Starlight 提供的加载器，负责从文件系统中扫描并读取所有文档文件
 import { docsLoader } from '@astrojs/starlight/loaders';
 // docsSchema：Starlight 提供的 Zod 数据结构，用于校验文档 frontmatter 字段（如 title、description 等）
@@ -13,5 +14,13 @@ export const collections = {
 	// 注册名为 "docs" 的集合，对应 src/content/docs/ 目录
 	// loader：使用 Starlight 的文档加载器读取文件
 	// schema：使用 Starlight 的文档 schema 验证每篇文档的 frontmatter 格式
-	docs: defineCollection({ loader: docsLoader(), schema: docsSchema() }),
+	docs: defineCollection({
+		loader: docsLoader(),
+		schema: docsSchema({
+			extend: z.object({
+				category: z.string().optional(),
+				relatedGames: z.array(z.string()).optional(),
+			}),
+		}),
+	}),
 };

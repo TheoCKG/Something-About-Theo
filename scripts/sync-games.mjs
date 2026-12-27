@@ -2,8 +2,8 @@
 // 同步游戏库数据 -> src/data/games.json，封面下载到 public/media/covers/。
 //
 // 两类游戏：
-//   1. 已拆解：src/data/games.manual.json 的 games[]，和 breakdowns.ts 里的文章一一对应
-//   2. 待拆解：自动从 Steam / PSN 游玩记录里发现（时长 ≥ discover.minHours），不需要手填；
+//   1. 手工收录：src/data/games.manual.json 的 games[]。是否有拆解由网站根据文章判断
+//   2. 自动收录：从 Steam / PSN 游玩记录里发现（时长 ≥ discover.minHours），不需要手填；
 //      想隐藏、改中文名、指定 Metacritic 链接，就在 games.manual.json 的 discover / extras 里写
 //
 // 数据源：
@@ -113,11 +113,12 @@ if (env.PSN_NPSSO) {
 	}
 }
 
+const manualSlugs = new Set(manual.games.map((g) => g.slug));
 const out = [];
 const usedPsn = new Set();
 const usedSteam = new Set();
 
-// ---------- 1. 已拆解的游戏 ----------
+// ---------- 1. 手工收录的游戏 ----------
 for (const g of manual.games) {
 	const prev = prevBySlug.get(g.slug);
 	(g.steam ?? []).forEach((id) => usedSteam.add(id));
@@ -137,8 +138,8 @@ for (const g of manual.games) {
 
 	const item = {
 		slug: g.slug,
-		written: true,
 		titleEn: g.titleEn,
+		nameZh: g.zh ?? null,
 		year: g.year,
 		steam: g.steam ?? [],
 		awards: findAwards([g.titleEn, ...(g.awardNames ?? [])]),
@@ -151,7 +152,7 @@ for (const g of manual.games) {
 	logRow(item);
 }
 
-// ---------- 2. 自动发现：玩过但还没写拆解的游戏 ----------
+// ---------- 2. 自动发现：手工名单以外的游戏 ----------
 const discover = { minHours: 2, ignore: [], ...(manual.discover ?? {}) };
 const ignore = new Set(discover.ignore.map(matchKey));
 const extrasCfg = Object.fromEntries(Object.entries(manual.extras ?? {}).map(([k, v]) => [matchKey(k), v]));
@@ -187,7 +188,6 @@ for (const grp of sortedGroups) {
 	const mc = await resolveMetacritic(mcSlug, grp.steam, prev);
 	const item = {
 		slug,
-		written: false,
 		titleEn,
 		nameZh: cfg.zh ?? null,
 		year: cfg.year ?? mc?.year ?? prev?.year ?? null,
@@ -206,7 +206,7 @@ for (const grp of sortedGroups) {
 // 某个平台这次没读到（key 过期 / 接口失败）时，保留上次发现的游戏，避免卡片墙突然缩水
 if (steamMode !== 'api' || !psnTitles) {
 	for (const prev of previous.games) {
-		if (prev.written === false && !freshExtraSlugs.has(prev.slug) && !extrasCfg[matchKey(prev.titleEn)]?.hidden) out.push(prev);
+		if (!manualSlugs.has(prev.slug) && !freshExtraSlugs.has(prev.slug) && !extrasCfg[matchKey(prev.titleEn)]?.hidden) out.push(prev);
 	}
 }
 
@@ -218,11 +218,11 @@ const result = {
 	games: out,
 };
 await writeFile(outPath, JSON.stringify(result, null, '\t') + '\n');
-log(`写入 ${path.relative(root, outPath)}（已拆解 ${out.filter((g) => g.written).length} 款，待拆解 ${out.filter((g) => !g.written).length} 款）`);
+log(`写入 ${path.relative(root, outPath)}（手工收录 ${manualSlugs.size} 款，自动收录 ${out.length - manualSlugs.size} 款）`);
 
 // ================= helpers =================
 function logRow(item) {
-	log(`${(item.written ? '' : '+ ') + item.titleEn}`.slice(0, 40).padEnd(40), `MC ${String(item.metacritic?.score ?? '—').padStart(3)}  时长 ${String(item.playtime.hours ?? '—').padStart(7)} h  奖项 ${String(item.awards.length).padStart(2)}  封面 ${item.cover ? '✓' : '—'}`);
+	log(`${(manualSlugs.has(item.slug) ? '' : '+ ') + item.titleEn}`.slice(0, 40).padEnd(40), `MC ${String(item.metacritic?.score ?? '—').padStart(3)}  时长 ${String(item.playtime.hours ?? '—').padStart(7)} h  奖项 ${String(item.awards.length).padStart(2)}  封面 ${item.cover ? '✓' : '—'}`);
 }
 
 function carryStaleSources(sources, prev) {

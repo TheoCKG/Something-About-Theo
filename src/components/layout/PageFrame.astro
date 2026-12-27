@@ -3,7 +3,7 @@
 // 教育 / 工作 / 项目是首页锚点，游戏 / 博客是独立页面；落地页自己负责标题区，普通文章页由这里统一输出面包屑 + 标题。
 import '../../styles/portfolio.css';
 import GameArticleHeader from '../games/GameArticleHeader.astro';
-import { getGameCard } from '../../data/gameCards';
+import { gameCards } from '../../data/gameCards';
 import { NAV, WRITING_TYPES, isEnglishPath, isLanding, stripLocale } from '../../data/site';
 import { RESUME_HREF, GITHUB_HREF } from '../../data/profile';
 
@@ -12,7 +12,10 @@ const isEnglish = isEnglishPath(Astro.url.pathname);
 const path = stripLocale(Astro.url.pathname);
 const landing = isLanding(Astro.url.pathname);
 const isBreakdown = path.startsWith('/blog/game-breakdown/');
-const game = isBreakdown ? getGameCard(path.split('/').pop()!) : undefined;
+const chapters = isBreakdown ? route.headings.filter((h) => h.depth === 2) : [];
+const articleGames = isBreakdown
+	? gameCards.filter((g) => g.href === path + '/').sort((a, b) => (a.year ?? 0) - (b.year ?? 0))
+	: [];
 const writingType = !landing && !isBreakdown ? WRITING_TYPES.find((w) => path.startsWith('/' + w.dir + '/')) : undefined;
 const homeHref = isEnglish ? '/en/' : '/';
 const isHome = path === '/';
@@ -41,9 +44,25 @@ const switchHref = isEnglish ? (path === '/' ? '/' : `${path}/`) : path === '/' 
 		<div class="folio-header-tools"><a href={switchHref} aria-label={t('English version', '切换到中文')}>{t('EN', '中文')}</a><a class="folio-header-cv" href={RESUME_HREF} download>{t('简历', 'RÉSUMÉ')} ↓</a></div>
 	</header>
 
-	<main id="_top" class:list={['folio-main', !landing && 'is-article']}>
-		{isBreakdown && <a class="article-breadcrumb" href="/blog/game-breakdown/">← {t('游戏经历', 'Game history')}</a>}
-		{game && <GameArticleHeader game={game} />}
+	<main id="_top" class:list={['folio-main', !landing && 'is-article', isBreakdown && 'is-breakdown']}>
+		{isBreakdown && (
+			<div class="study-nav not-content" data-pagefind-ignore>
+				<a class="article-breadcrumb" href="/blog/game-breakdown/">← {t('游戏经历', 'Game history')}</a>
+				{chapters.length > 0 && (
+					<details>
+						<summary>章节目录</summary>
+						<nav aria-label="章节目录">
+							{chapters.map((chapter) => <a href={'#' + chapter.slug}>{chapter.text}</a>)}
+						</nav>
+					</details>
+				)}
+			</div>
+		)}
+		{articleGames.length > 0 && (
+			<div class:list={{ 'game-series': articleGames.length > 1 }}>
+				{articleGames.map((game) => <GameArticleHeader game={game} />)}
+			</div>
+		)}
 		{!landing && !isBreakdown && (
 			<header class="page-head not-content">
 				<a class="article-breadcrumb" href={localize('/blog')}>← {t('博客', 'Blog')}{writingType && <span> / {t(writingType.zh, writingType.en)}</span>}</a>

@@ -1,5 +1,5 @@
 {
-	"$comment": "手工维护的游戏档案。games[] 是已写拆解的游戏（与 breakdowns.ts 对应）；没写拆解的游戏由 sync-games.mjs 从 Steam/PSN 自动发现，discover 控制门槛和忽略名单，extras 可给自动发现的游戏补中文名、隐藏、指定 Metacritic slug、手填时长、关联测评文章。奖项不在这里填，统一维护在 awards.json。hours 为手填时长，会与 Steam/PSN 自动时长相加；不想相加时用 hoursOverride。",
+	"$comment": "手工维护的游戏档案。games[] 保存手动维护的游戏与中文名，拆解状态由已发布的文章决定。其余游戏由 sync-games.mjs 从 Steam/PSN 自动发现，discover 控制门槛和忽略名单，extras 可给自动发现的游戏补中文名、隐藏、指定 Metacritic slug、手填时长、关联测评文章。奖项不在这里填，统一维护在 awards.json。hours 为手填时长，会与 Steam/PSN 自动时长相加；不想相加时用 hoursOverride。",
 	"profile": {
 		"steamId": "76561198278926562"
 	},
@@ -211,6 +211,7 @@
 	"games": [
 		{
 			"slug": "monster-hunter-world",
+			"zh": "怪物猎人：世界",
 			"titleEn": "Monster Hunter: World",
 			"year": 2018,
 			"metacritic": "monster-hunter-world",
@@ -224,6 +225,7 @@
 		},
 		{
 			"slug": "bloodborne",
+			"zh": "血源诅咒",
 			"titleEn": "Bloodborne",
 			"year": 2015,
 			"metacritic": "bloodborne",
@@ -234,6 +236,7 @@
 		},
 		{
 			"slug": "black-myth-wukong",
+			"zh": "黑神话：悟空",
 			"titleEn": "Black Myth: Wukong",
 			"year": 2024,
 			"metacritic": "black-myth-wukong",
@@ -246,6 +249,7 @@
 		},
 		{
 			"slug": "sekiro",
+			"zh": "只狼",
 			"titleEn": "Sekiro: Shadows Die Twice",
 			"year": 2019,
 			"metacritic": "sekiro-shadows-die-twice",
@@ -258,6 +262,7 @@
 		},
 		{
 			"slug": "the-witcher-3",
+			"zh": "巫师3",
 			"titleEn": "The Witcher 3: Wild Hunt",
 			"year": 2015,
 			"metacritic": "the-witcher-3-wild-hunt",
@@ -270,6 +275,7 @@
 		},
 		{
 			"slug": "gta-v",
+			"zh": "GTA5",
 			"titleEn": "Grand Theft Auto V",
 			"year": 2013,
 			"metacritic": "grand-theft-auto-v",
@@ -284,6 +290,7 @@
 		},
 		{
 			"slug": "god-of-war-3",
+			"zh": "战神3",
 			"titleEn": "God of War III",
 			"year": 2010,
 			"metacritic": "god-of-war-iii",
@@ -295,6 +302,7 @@
 		},
 		{
 			"slug": "nioh",
+			"zh": "仁王",
 			"titleEn": "Nioh",
 			"year": 2017,
 			"metacritic": "nioh",
@@ -310,6 +318,7 @@
 		},
 		{
 			"slug": "nioh-2",
+			"zh": "仁王2",
 			"titleEn": "Nioh 2",
 			"year": 2020,
 			"metacritic": "nioh-2",
@@ -322,6 +331,7 @@
 		},
 		{
 			"slug": "monster-hunter-rise",
+			"zh": "怪物猎人：崛起",
 			"titleEn": "Monster Hunter Rise",
 			"year": 2021,
 			"metacritic": "monster-hunter-rise",
@@ -334,6 +344,7 @@
 		},
 		{
 			"slug": "apex-legends",
+			"zh": "APEX",
 			"titleEn": "Apex Legends",
 			"year": 2019,
 			"metacritic": "apex-legends",
@@ -346,6 +357,7 @@
 		},
 		{
 			"slug": "valorant",
+			"zh": "无畏契约",
 			"titleEn": "VALORANT",
 			"year": 2020,
 			"metacritic": "valorant",
@@ -357,6 +369,7 @@
 		},
 		{
 			"slug": "overwatch",
+			"zh": "守望先锋",
 			"titleEn": "Overwatch",
 			"year": 2016,
 			"metacritic": "overwatch-2016",
@@ -371,6 +384,7 @@
 		},
 		{
 			"slug": "the-division",
+			"zh": "全境封锁1",
 			"titleEn": "Tom Clancy's The Division",
 			"year": 2016,
 			"metacritic": "tom-clancys-the-division",
@@ -386,6 +400,7 @@
 		},
 		{
 			"slug": "the-division-2",
+			"zh": "全境封锁2",
 			"titleEn": "Tom Clancy's The Division 2",
 			"year": 2019,
 			"metacritic": "tom-clancys-the-division-2",
@@ -398,6 +413,7 @@
 		},
 		{
 			"slug": "ghost-of-tsushima",
+			"zh": "对马岛之魂",
 			"titleEn": "Ghost of Tsushima",
 			"year": 2020,
 			"metacritic": "ghost-of-tsushima",
@@ -410,6 +426,7 @@
 		},
 		{
 			"slug": "genshin-impact",
+			"zh": "原神",
 			"titleEn": "Genshin Impact",
 			"year": 2020,
 			"metacritic": "genshin-impact",
@@ -420,6 +437,7 @@
 		},
 		{
 			"slug": "zenless-zone-zero",
+			"zh": "绝区零",
 			"titleEn": "Zenless Zone Zero",
 			"year": 2024,
 			"metacritic": "zenless-zone-zero",
@@ -430,6 +448,7 @@
 		},
 		{
 			"slug": "honkai-star-rail",
+			"zh": "崩坏：星穹铁道",
 			"titleEn": "Honkai: Star Rail",
 			"year": 2023,
 			"metacritic": "honkai-star-rail",
@@ -441,6 +460,7 @@
 		},
 		{
 			"slug": "god-of-war-2018",
+			"zh": "战神2018",
 			"titleEn": "God of War",
 			"year": 2018,
 			"metacritic": "god-of-war",
@@ -453,6 +473,7 @@
 		},
 		{
 			"slug": "god-of-war-ragnarok",
+			"zh": "战神：诸神黄昏",
 			"titleEn": "God of War Ragnarök",
 			"year": 2022,
 			"metacritic": "god-of-war-ragnarok",
@@ -465,6 +486,7 @@
 		},
 		{
 			"slug": "the-last-of-us",
+			"zh": "最后生还者1",
 			"titleEn": "The Last of Us",
 			"year": 2013,
 			"metacritic": "the-last-of-us",
@@ -483,6 +505,7 @@
 		},
 		{
 			"slug": "the-last-of-us-part-2",
+			"zh": "最后生还者2",
 			"titleEn": "The Last of Us Part II",
 			"year": 2020,
 			"metacritic": "the-last-of-us-part-ii",
@@ -496,6 +519,7 @@
 		},
 		{
 			"slug": "uncharted",
+			"zh": "神秘海域1",
 			"titleEn": "Uncharted: Drake's Fortune",
 			"year": 2007,
 			"metacritic": "uncharted-drakes-fortune",
@@ -507,6 +531,7 @@
 		},
 		{
 			"slug": "uncharted-2",
+			"zh": "神秘海域2",
 			"titleEn": "Uncharted 2: Among Thieves",
 			"year": 2009,
 			"metacritic": "uncharted-2-among-thieves",
@@ -518,6 +543,7 @@
 		},
 		{
 			"slug": "uncharted-3",
+			"zh": "神秘海域3",
 			"titleEn": "Uncharted 3: Drake's Deception",
 			"year": 2011,
 			"metacritic": "uncharted-3-drakes-deception",
@@ -529,6 +555,7 @@
 		},
 		{
 			"slug": "uncharted-4",
+			"zh": "神秘海域4",
 			"titleEn": "Uncharted 4: A Thief's End",
 			"year": 2016,
 			"metacritic": "uncharted-4-a-thiefs-end",
@@ -542,6 +569,7 @@
 		},
 		{
 			"slug": "marvels-spider-man",
+			"zh": "漫威蜘蛛侠",
 			"titleEn": "Marvel's Spider-Man",
 			"year": 2018,
 			"metacritic": "marvels-spider-man",
@@ -559,6 +587,7 @@
 		},
 		{
 			"slug": "spider-man-miles-morales",
+			"zh": "漫威蜘蛛侠：迈尔斯",
 			"titleEn": "Marvel's Spider-Man: Miles Morales",
 			"year": 2020,
 			"metacritic": "marvels-spider-man-miles-morales",
@@ -571,6 +600,7 @@
 		},
 		{
 			"slug": "red-dead-redemption-2",
+			"zh": "荒野大镖客2",
 			"titleEn": "Red Dead Redemption 2",
 			"year": 2018,
 			"metacritic": "red-dead-redemption-2",
@@ -583,6 +613,7 @@
 		},
 		{
 			"slug": "death-stranding",
+			"zh": "死亡搁浅",
 			"titleEn": "Death Stranding",
 			"year": 2019,
 			"metacritic": "death-stranding",
@@ -599,6 +630,7 @@
 		},
 		{
 			"slug": "star-wars-battlefront-2",
+			"zh": "星球大战：前线2",
 			"titleEn": "Star Wars Battlefront II",
 			"year": 2017,
 			"metacritic": "star-wars-battlefront-ii",
@@ -612,6 +644,7 @@
 		},
 		{
 			"slug": "what-remains-of-edith-finch",
+			"zh": "艾迪芬奇的记忆",
 			"titleEn": "What Remains of Edith Finch",
 			"year": 2017,
 			"metacritic": "what-remains-of-edith-finch",
@@ -624,6 +657,7 @@
 		},
 		{
 			"slug": "it-takes-two",
+			"zh": "双人成行",
 			"titleEn": "It Takes Two",
 			"year": 2021,
 			"metacritic": "it-takes-two",
@@ -636,6 +670,7 @@
 		},
 		{
 			"slug": "gris",
+			"zh": "GRIS",
 			"titleEn": "GRIS",
 			"year": 2018,
 			"metacritic": "gris",
@@ -648,6 +683,7 @@
 		},
 		{
 			"slug": "how-to-fish",
+			"zh": "How to Fish",
 			"titleEn": "How to Fish",
 			"year": 2026,
 			"metacritic": "how-to-fish",
@@ -658,6 +694,7 @@
 		},
 		{
 			"slug": "the-roottrees-are-dead",
+			"zh": "鲁特里一家死了",
 			"titleEn": "The Roottrees are Dead",
 			"year": 2025,
 			"metacritic": "the-roottrees-are-dead",

@@ -22,7 +22,7 @@ const stats = [
 	{ k: 'S1', label: t('工作经历', 'Studios'), value: pad(jobs.length), unit: t('段', '') },
 	{ k: 'S2', label: t('项目经历', 'Projects'), value: pad(projects.length), unit: t('个', '') },
 	{ k: 'S3', label: t('玩过游戏', 'Games played'), value: String(S.games), unit: t('款', '') },
-	{ k: 'S4', label: t('设计拆解', 'Breakdowns'), value: String(S.written), unit: t('篇', '') },
+	{ k: 'S4', label: t('设计拆解', 'Breakdowns'), value: String(S.studies), unit: t('篇', '') },
 	{ k: 'S5', label: t('游玩时长', 'Hours played'), value: S.totalHours.toLocaleString('en-US'), unit: 'h' },
 ];
 ---
@@ -144,13 +144,13 @@ const stats = [
 		name={t('游戏经历', 'Games')}
 		code="PLAY"
 		title={t('游戏经历', 'Games')}
-		lead={t(`玩过 ${S.games} 款，其中 ${S.written} 款写了设计拆解。卡片上是我的游玩时长、Metacritic 评分和 TGA / 金摇杆奖项。`, `${S.games} games played, ${S.written} written up as design breakdowns (in Chinese), with my playtime, Metacritic scores and TGA / Golden Joystick awards.`)}
+		lead={t(`玩过 ${S.games} 款，写了 ${S.studies} 篇设计拆解。卡片上是我的游玩时长、Metacritic 评分和 TGA / 金摇杆奖项。`, `${S.games} games played, ${S.studies} design breakdowns (in Chinese), with my playtime, Metacritic scores and TGA / Golden Joystick awards.`)}
 		link={{ href: '/blog/game-breakdown/', label: t(`查看游戏经历 · ${S.games} 款`, `View game history · ${S.games}`) }}
 		alt
 	>
 		<dl class="mini-stats">
 			<div><dt>HOURS</dt><dd>{S.totalHours.toLocaleString('en-US')}</dd></div>
-			<div><dt>STUDIES</dt><dd>{S.written}</dd></div>
+			<div><dt>STUDIES</dt><dd>{S.studies}</dd></div>
 			<div class="is-gold"><dt>GOTY</dt><dd>{pad(S.goty)}</dd></div>
 			<div><dt>AVG MC</dt><dd>{S.avgMc ?? '—'}</dd></div>
 		</dl>

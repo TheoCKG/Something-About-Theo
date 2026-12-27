@@ -1,7 +1,7 @@
 ---
 // 游戏经历：玩过的所有游戏（已拆解的可点进文章，待拆解的只展示数据）+ 档案统计 + 筛选/排序/搜索。
 import GameCard from './GameCard.astro';
-import { gameCards, gameCategories, syncedAt } from '../../data/gameCards';
+import { gameCards, gameCategories, libraryStats, syncedAt } from '../../data/gameCards';
 
 const written = gameCards.filter((g) => g.written);
 const unwritten = gameCards.filter((g) => !g.written);
@@ -34,10 +34,10 @@ const statusTabs = [
 		<div class="gw-hero-copy">
 			<p class="gw-kicker"><span></span> PLAYER FILE / GAME HISTORY</p>
 			<h1>玩过，<br />然后<span>拆开。</span></h1>
-			<p class="gw-lead">这里是我玩过的 {gameCards.length} 款游戏，其中 {written.length} 款写了设计拆解，点卡片进入；其余 {unwritten.length} 款来自 Steam / PlayStation 的游玩记录，标为“待拆解”。卡片上是我的游玩时长、Metacritic 媒体评分，以及它在 TGA 和金摇杆拿过的奖。</p>
+			<p class="gw-lead">这里记录了我玩过的 {gameCards.length} 款游戏。{libraryStats.studies} 篇设计拆解覆盖 {written.length} 款游戏，其中《仁王》和《仁王2》合在一篇里对比。选择“已拆解”，点击卡片就能阅读全文。</p>
 		</div>
 		<dl class="gw-stats">
-			<div><dt>GAMES</dt><dd>{gameCards.length}</dd><span>款玩过 · {written.length} 篇拆解</span></div>
+			<div><dt>GAMES</dt><dd>{gameCards.length}</dd><span>款玩过 · {libraryStats.studies} 篇拆解</span></div>
 			<div><dt>HOURS</dt><dd>{timed.length ? Math.round(totalHours).toLocaleString('en-US') : '—'}</dd><span>{timed.length} 款有时长记录</span></div>
 			<div class="is-gold"><dt>GOTY</dt><dd>{pad(grandGames.length)}</dd><span>款拿过年度游戏</span></div>
 			<div><dt>AWARDS</dt><dd>{tgaTotal + gjTotal}</dd><span>TGA {tgaTotal} · 金摇杆 {gjTotal}</span></div>
@@ -91,7 +91,7 @@ const statusTabs = [
 	<footer class="gw-note">
 		<span>DATA NOTE</span>
 		<p>
-			评分来自 <a href="https://www.metacritic.com/" target="_blank" rel="noreferrer">Metacritic</a> 媒体均分（取该作主平台）；奖项为 The Game Awards（2014 起）与 Golden Joystick Awards（2013 起）的获奖记录，不含提名，资料片获奖计入本体；游玩时长来自 Steam / PlayStation 账号，战网、拳头等平台为手动记录，合集与跨平台游玩合并计算；“待拆解”只收录游玩 2 小时以上的游戏。数据同步于 {syncDate}。部分文章含剧透，详见篇首。
+			评分来自 <a href="https://www.metacritic.com/" target="_blank" rel="noreferrer">Metacritic</a> 媒体均分（取该作主平台）；奖项为 The Game Awards（2014 起）与 Golden Joystick Awards（2013 起）的获奖记录，不含提名，资料片获奖计入本体；游玩时长来自 Steam / PlayStation 账号，战网、拳头等平台为手动记录，合集与跨平台游玩合并计算；自动收录的游戏需至少游玩 2 小时。数据同步于 {syncDate}。部分拆解涉及剧情和后期首领。
 		</p>
 	</footer>
 </game-wall>
@@ -114,6 +114,7 @@ const statusTabs = [
 			// 记住上次的筛选，从文章返回时不丢
 			try { Object.assign(state, JSON.parse(sessionStorage.getItem('gw:state2') ?? '{}')); } catch {}
 			if (state.sort === 'index') state.sort = initial.sort; // 沿用旧会话中的其他筛选条件
+			if (state.category && ![...filters].some((b) => b.dataset.filter === state.category)) state.category = '';
 			input.value = state.q;
 			select.value = state.sort;
 

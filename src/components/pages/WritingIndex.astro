@@ -3,7 +3,7 @@
 import { getCollection } from 'astro:content';
 import Section from '../home/Section.astro';
 import { WRITING_TYPES, isEnglishPath } from '../../data/site';
-import { gameCards } from '../../data/gameCards';
+import { libraryStats } from '../../data/gameCards';
 
 interface Props { compact?: boolean; limit?: number }
 const { compact = false, limit } = Astro.props;
@@ -17,7 +17,6 @@ const groups = WRITING_TYPES.map((t) => ({
 		.sort((a, b) => a.title.localeCompare(b.title)),
 })).filter((g) => g.items.length);
 const flat = groups.flatMap((g) => g.items.map((i) => ({ ...i, type: en ? g.en : g.zh })));
-const written = gameCards.filter((g) => g.written).length;
 ---
 
 {compact ? (
@@ -31,7 +30,7 @@ const written = gameCards.filter((g) => g.written).length;
 		<Section num={5} name={en ? 'Blog' : '博客'} code="LOG" title={en ? 'Blog' : '博客'} headingLevel="h1" lead={en ? 'Design notes and essays (in Chinese). Find game breakdowns under Game History.' : '设计笔记与随笔。游戏拆解收录在「游戏经历」中。'}>
 			<a class="writing-promo" href="/blog/game-breakdown/">
 				<span class="folio-kicker">{en ? 'GAME HISTORY · 中文' : '游戏经历'}</span>
-				<strong>{en ? `${written} game breakdowns` : `${written} 篇游戏拆解`}</strong>
+				<strong>{en ? `${libraryStats.studies} game breakdowns` : `${libraryStats.studies} 篇游戏拆解`}</strong>
 				<span>{en ? 'Filed by game, with playtime, Metacritic scores and awards' : '按游戏归档，附游玩时长、Metacritic 评分与获奖记录'} ↗</span>
 			</a>
 			{groups.map((g) => (

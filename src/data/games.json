@@ -8,8 +8,8 @@
 	"games": [
 		{
 			"slug": "monster-hunter-world",
-			"written": true,
 			"titleEn": "Monster Hunter: World",
+			"nameZh": "怪物猎人：世界",
 			"year": 2018,
 			"steam": [
 				582010
@@ -47,8 +47,8 @@
 		},
 		{
 			"slug": "bloodborne",
-			"written": true,
 			"titleEn": "Bloodborne",
+			"nameZh": "血源诅咒",
 			"year": 2015,
 			"steam": [],
 			"awards": [
@@ -83,8 +83,8 @@
 		},
 		{
 			"slug": "black-myth-wukong",
-			"written": true,
 			"titleEn": "Black Myth: Wukong",
+			"nameZh": "黑神话：悟空",
 			"year": 2024,
 			"steam": [
 				2358720
@@ -132,8 +132,8 @@
 		},
 		{
 			"slug": "sekiro",
-			"written": true,
 			"titleEn": "Sekiro: Shadows Die Twice",
+			"nameZh": "只狼",
 			"year": 2019,
 			"steam": [
 				814380
@@ -171,8 +171,8 @@
 		},
 		{
 			"slug": "the-witcher-3",
-			"written": true,
 			"titleEn": "The Witcher 3: Wild Hunt",
+			"nameZh": "巫师3",
 			"year": 2015,
 			"steam": [
 				292030
@@ -256,8 +256,8 @@
 		},
 		{
 			"slug": "gta-v",
-			"written": true,
 			"titleEn": "Grand Theft Auto V",
+			"nameZh": "GTA5",
 			"year": 2013,
 			"steam": [
 				271590,
@@ -324,8 +324,8 @@
 		},
 		{
 			"slug": "god-of-war-3",
-			"written": true,
 			"titleEn": "God of War III",
+			"nameZh": "战神3",
 			"year": 2010,
 			"steam": [],
 			"awards": [],
@@ -349,8 +349,8 @@
 		},
 		{
 			"slug": "nioh",
-			"written": true,
 			"titleEn": "Nioh",
+			"nameZh": "仁王",
 			"year": 2017,
 			"steam": [
 				485510
@@ -376,8 +376,8 @@
 		},
 		{
 			"slug": "nioh-2",
-			"written": true,
 			"titleEn": "Nioh 2",
+			"nameZh": "仁王2",
 			"year": 2020,
 			"steam": [
 				1325200
@@ -403,8 +403,8 @@
 		},
 		{
 			"slug": "monster-hunter-rise",
-			"written": true,
 			"titleEn": "Monster Hunter Rise",
+			"nameZh": "怪物猎人：崛起",
 			"year": 2021,
 			"steam": [
 				1446780
@@ -430,8 +430,8 @@
 		},
 		{
 			"slug": "apex-legends",
-			"written": true,
 			"titleEn": "Apex Legends",
+			"nameZh": "APEX",
 			"year": 2019,
 			"steam": [
 				1172470
@@ -469,8 +469,8 @@
 		},
 		{
 			"slug": "valorant",
-			"written": true,
 			"titleEn": "VALORANT",
+			"nameZh": "无畏契约",
 			"year": 2020,
 			"steam": [],
 			"awards": [
@@ -510,8 +510,8 @@
 		},
 		{
 			"slug": "overwatch",
-			"written": true,
 			"titleEn": "Overwatch",
+			"nameZh": "守望先锋",
 			"year": 2016,
 			"steam": [
 				2357570
@@ -610,8 +610,8 @@
 		},
 		{
 			"slug": "the-division",
-			"written": true,
 			"titleEn": "Tom Clancy's The Division",
+			"nameZh": "全境封锁1",
 			"year": 2016,
 			"steam": [
 				365590
@@ -637,8 +637,8 @@
 		},
 		{
 			"slug": "the-division-2",
-			"written": true,
 			"titleEn": "Tom Clancy's The Division 2",
+			"nameZh": "全境封锁2",
 			"year": 2019,
 			"steam": [
 				2221490
@@ -664,8 +664,8 @@
 		},
 		{
 			"slug": "ghost-of-tsushima",
-			"written": true,
 			"titleEn": "Ghost of Tsushima",
+			"nameZh": "对马岛之魂",
 			"year": 2020,
 			"steam": [
 				2215430
@@ -708,8 +708,8 @@
 		},
 		{
 			"slug": "genshin-impact",
-			"written": true,
 			"titleEn": "Genshin Impact",
+			"nameZh": "原神",
 			"year": 2020,
 			"steam": [],
 			"awards": [
@@ -749,8 +749,8 @@
 		},
 		{
 			"slug": "zenless-zone-zero",
-			"written": true,
 			"titleEn": "Zenless Zone Zero",
+			"nameZh": "绝区零",
 			"year": 2024,
 			"steam": [],
 			"awards": [],
@@ -774,8 +774,8 @@
 		},
 		{
 			"slug": "honkai-star-rail",
-			"written": true,
 			"titleEn": "Honkai: Star Rail",
+			"nameZh": "崩坏：星穹铁道",
 			"year": 2023,
 			"steam": [],
 			"awards": [
@@ -810,8 +810,8 @@
 		},
 		{
 			"slug": "god-of-war-2018",
-			"written": true,
 			"titleEn": "God of War",
+			"nameZh": "战神2018",
 			"year": 2018,
 			"steam": [
 				1593500
@@ -874,8 +874,8 @@
 		},
 		{
 			"slug": "god-of-war-ragnarok",
-			"written": true,
 			"titleEn": "God of War Ragnarök",
+			"nameZh": "战神：诸神黄昏",
 			"year": 2022,
 			"steam": [
 				2322010
@@ -933,8 +933,8 @@
 		},
 		{
 			"slug": "the-last-of-us",
-			"written": true,
 			"titleEn": "The Last of Us",
+			"nameZh": "最后生还者1",
 			"year": 2013,
 			"steam": [
 				1888930
@@ -983,8 +983,8 @@
 		},
 		{
 			"slug": "the-last-of-us-part-2",
-			"written": true,
 			"titleEn": "The Last of Us Part II",
+			"nameZh": "最后生还者2",
 			"year": 2020,
 			"steam": [
 				2531310
@@ -1074,8 +1074,8 @@
 		},
 		{
 			"slug": "uncharted",
-			"written": true,
 			"titleEn": "Uncharted: Drake's Fortune",
+			"nameZh": "神秘海域1",
 			"year": 2007,
 			"steam": [],
 			"awards": [],
@@ -1099,8 +1099,8 @@
 		},
 		{
 			"slug": "uncharted-2",
-			"written": true,
 			"titleEn": "Uncharted 2: Among Thieves",
+			"nameZh": "神秘海域2",
 			"year": 2009,
 			"steam": [],
 			"awards": [],
@@ -1124,8 +1124,8 @@
 		},
 		{
 			"slug": "uncharted-3",
-			"written": true,
 			"titleEn": "Uncharted 3: Drake's Deception",
+			"nameZh": "神秘海域3",
 			"year": 2011,
 			"steam": [],
 			"awards": [],
@@ -1149,8 +1149,8 @@
 		},
 		{
 			"slug": "uncharted-4",
-			"written": true,
 			"titleEn": "Uncharted 4: A Thief's End",
+			"nameZh": "神秘海域4",
 			"year": 2016,
 			"steam": [
 				1659420
@@ -1193,8 +1193,8 @@
 		},
 		{
 			"slug": "marvels-spider-man",
-			"written": true,
 			"titleEn": "Marvel's Spider-Man",
+			"nameZh": "漫威蜘蛛侠",
 			"year": 2018,
 			"steam": [
 				1817070
@@ -1220,8 +1220,8 @@
 		},
 		{
 			"slug": "spider-man-miles-morales",
-			"written": true,
 			"titleEn": "Marvel's Spider-Man: Miles Morales",
+			"nameZh": "漫威蜘蛛侠：迈尔斯",
 			"year": 2020,
 			"steam": [
 				1817190
@@ -1247,8 +1247,8 @@
 		},
 		{
 			"slug": "red-dead-redemption-2",
-			"written": true,
 			"titleEn": "Red Dead Redemption 2",
+			"nameZh": "荒野大镖客2",
 			"year": 2018,
 			"steam": [
 				1174180
@@ -1301,8 +1301,8 @@
 		},
 		{
 			"slug": "death-stranding",
-			"written": true,
 			"titleEn": "Death Stranding",
+			"nameZh": "死亡搁浅",
 			"year": 2019,
 			"steam": [
 				1190460,
@@ -1351,8 +1351,8 @@
 		},
 		{
 			"slug": "star-wars-battlefront-2",
-			"written": true,
 			"titleEn": "Star Wars Battlefront II",
+			"nameZh": "星球大战：前线2",
 			"year": 2017,
 			"steam": [
 				1237950
@@ -1378,8 +1378,8 @@
 		},
 		{
 			"slug": "what-remains-of-edith-finch",
-			"written": true,
 			"titleEn": "What Remains of Edith Finch",
+			"nameZh": "艾迪芬奇的记忆",
 			"year": 2017,
 			"steam": [
 				501300
@@ -1411,8 +1411,8 @@
 		},
 		{
 			"slug": "it-takes-two",
-			"written": true,
 			"titleEn": "It Takes Two",
+			"nameZh": "双人成行",
 			"year": 2021,
 			"steam": [
 				1426210
@@ -1460,8 +1460,8 @@
 		},
 		{
 			"slug": "gris",
-			"written": true,
 			"titleEn": "GRIS",
+			"nameZh": "GRIS",
 			"year": 2018,
 			"steam": [
 				683320
@@ -1493,8 +1493,8 @@
 		},
 		{
 			"slug": "how-to-fish",
-			"written": true,
 			"titleEn": "How to Fish",
+			"nameZh": "How to Fish",
 			"year": 2026,
 			"steam": [
 				4001890
@@ -1520,8 +1520,8 @@
 		},
 		{
 			"slug": "the-roottrees-are-dead",
-			"written": true,
 			"titleEn": "The Roottrees are Dead",
+			"nameZh": "鲁特里一家死了",
 			"year": 2025,
 			"steam": [
 				2754380
@@ -1547,7 +1547,6 @@
 		},
 		{
 			"slug": "g-star-wars-battlefront",
-			"written": false,
 			"titleEn": "Star Wars Battlefront",
 			"nameZh": "星球大战：前线",
 			"year": 2015,
@@ -1574,7 +1573,6 @@
 		},
 		{
 			"slug": "g-fall-guys-ultimate-knockout",
-			"written": false,
 			"titleEn": "Fall Guys: Ultimate Knockout",
 			"nameZh": "糖豆人：终极淘汰赛",
 			"year": 2020,
@@ -1617,7 +1615,6 @@
 		},
 		{
 			"slug": "g-thronebreaker-the-witcher-tales",
-			"written": false,
 			"titleEn": "Thronebreaker: The Witcher Tales",
 			"nameZh": "王权的陨落：巫师故事",
 			"year": 2018,
@@ -1644,7 +1641,6 @@
 		},
 		{
 			"slug": "g-gran-turismo-sport",
-			"written": false,
 			"titleEn": "Gran Turismo Sport",
 			"nameZh": "GT Sport",
 			"year": 2017,
@@ -1671,7 +1667,6 @@
 		},
 		{
 			"slug": "g-horizon-zero-dawn",
-			"written": false,
 			"titleEn": "Horizon Zero Dawn",
 			"nameZh": "地平线：零之曙光",
 			"year": 2017,
@@ -1715,7 +1710,6 @@
 		},
 		{
 			"slug": "g-far-cry-3",
-			"written": false,
 			"titleEn": "Far Cry 3",
 			"nameZh": "孤岛惊魂3",
 			"year": 2012,
@@ -1749,7 +1743,6 @@
 		},
 		{
 			"slug": "g-phantom-blade-zero",
-			"written": false,
 			"titleEn": "Phantom Blade Zero",
 			"nameZh": "影之刃零",
 			"year": 2026,
@@ -1776,7 +1769,6 @@
 		},
 		{
 			"slug": "g-umbrella-corps",
-			"written": false,
 			"titleEn": "Umbrella Corps",
 			"nameZh": null,
 			"year": 2016,
@@ -1803,7 +1795,6 @@
 		},
 		{
 			"slug": "g-assassins-creed-iv-black-flag",
-			"written": false,
 			"titleEn": "Assassin's Creed IV Black Flag",
 			"nameZh": "刺客信条4：黑旗",
 			"year": 2013,
@@ -1841,7 +1832,6 @@
 		},
 		{
 			"slug": "g-detroit-become-human",
-			"written": false,
 			"titleEn": "Detroit: Become Human",
 			"nameZh": "底特律：变人",
 			"year": 2018,
@@ -1875,7 +1865,6 @@
 		},
 		{
 			"slug": "g-resident-evil-0",
-			"written": false,
 			"titleEn": "Resident Evil 0",
 			"nameZh": "生化危机0",
 			"year": 2002,
@@ -1902,7 +1891,6 @@
 		},
 		{
 			"slug": "g-watch-dogs",
-			"written": false,
 			"titleEn": "Watch Dogs",
 			"nameZh": "看门狗",
 			"year": 2014,
@@ -1932,7 +1920,6 @@
 		},
 		{
 			"slug": "g-13-sentinels-aegis-rim",
-			"written": false,
 			"titleEn": "13 Sentinels: Aegis Rim",
 			"nameZh": "十三机兵防卫圈",
 			"year": 2020,
@@ -1959,7 +1946,6 @@
 		},
 		{
 			"slug": "g-playerunknowns-battlegrounds",
-			"written": false,
 			"titleEn": "PUBG: Battlegrounds",
 			"nameZh": "绝地求生",
 			"year": 2017,
@@ -2004,7 +1990,6 @@
 		},
 		{
 			"slug": "g-cuphead",
-			"written": false,
 			"titleEn": "Cuphead",
 			"nameZh": "茶杯头",
 			"year": 2017,
@@ -2063,7 +2048,6 @@
 		},
 		{
 			"slug": "g-dinkum",
-			"written": false,
 			"titleEn": "Dinkum",
 			"nameZh": null,
 			"year": 2025,
@@ -2092,7 +2076,6 @@
 		},
 		{
 			"slug": "g-nine-parchments",
-			"written": false,
 			"titleEn": "Nine Parchments",
 			"nameZh": "九张羊皮纸",
 			"year": 2017,
@@ -2119,7 +2102,6 @@
 		},
 		{
 			"slug": "g-gremlins-inc",
-			"written": false,
 			"titleEn": "Gremlins, Inc.",
 			"nameZh": null,
 			"year": 2015,
@@ -2148,7 +2130,6 @@
 		},
 		{
 			"slug": "g-overcooked-2",
-			"written": false,
 			"titleEn": "Overcooked! 2",
 			"nameZh": "胡闹厨房2",
 			"year": 2018,
@@ -2184,7 +2165,6 @@
 		},
 		{
 			"slug": "g-battlefield-v",
-			"written": false,
 			"titleEn": "Battlefield V",
 			"nameZh": "战地5",
 			"year": 2018,
@@ -2211,7 +2191,6 @@
 		},
 		{
 			"slug": "g-battlefield-6",
-			"written": false,
 			"titleEn": "Battlefield 6",
 			"nameZh": "战地6",
 			"year": 2025,
@@ -2247,7 +2226,6 @@
 		},
 		{
 			"slug": "g-the-order-1886",
-			"written": false,
 			"titleEn": "The Order: 1886",
 			"nameZh": "教团：1886",
 			"year": 2015,
@@ -2274,7 +2252,6 @@
 		},
 		{
 			"slug": "g-pc-building-simulator",
-			"written": false,
 			"titleEn": "PC Building Simulator",
 			"nameZh": "装机模拟器",
 			"year": 2019,
@@ -2303,7 +2280,6 @@
 		},
 		{
 			"slug": "g-beyond-two-souls",
-			"written": false,
 			"titleEn": "Beyond: Two Souls",
 			"nameZh": "超凡双生",
 			"year": 2013,
@@ -2330,7 +2306,6 @@
 		},
 		{
 			"slug": "g-slay-the-spire-2",
-			"written": false,
 			"titleEn": "Slay the Spire 2",
 			"nameZh": "杀戮尖塔2",
 			"year": null,
@@ -2359,7 +2334,6 @@
 		},
 		{
 			"slug": "g-first-class-trouble",
-			"written": false,
 			"titleEn": "First Class Trouble",
 			"nameZh": null,
 			"year": 2021,
@@ -2386,7 +2360,6 @@
 		},
 		{
 			"slug": "g-heavy-rain",
-			"written": false,
 			"titleEn": "Heavy Rain",
 			"nameZh": "暴雨",
 			"year": 2010,
@@ -2413,7 +2386,6 @@
 		},
 		{
 			"slug": "g-tabletop-simulator",
-			"written": false,
 			"titleEn": "Tabletop Simulator",
 			"nameZh": "桌游模拟器",
 			"year": 2014,
@@ -2442,7 +2414,6 @@
 		},
 		{
 			"slug": "g-split-fiction",
-			"written": false,
 			"titleEn": "Split Fiction",
 			"nameZh": "双影奇境",
 			"year": 2025,
@@ -2469,7 +2440,6 @@
 		},
 		{
 			"slug": "g-remnant-from-the-ashes",
-			"written": false,
 			"titleEn": "Remnant: From the Ashes",
 			"nameZh": "遗迹：灰烬重生",
 			"year": 2019,
@@ -2498,7 +2468,6 @@
 		},
 		{
 			"slug": "g-absolum",
-			"written": false,
 			"titleEn": "Absolum",
 			"nameZh": null,
 			"year": 2025,
@@ -2527,7 +2496,6 @@
 		},
 		{
 			"slug": "g-super-bunny-man",
-			"written": false,
 			"titleEn": "Super Bunny Man",
 			"nameZh": "超级兔子人",
 			"year": 2023,
@@ -2556,7 +2524,6 @@
 		},
 		{
 			"slug": "g-chinese-parents",
-			"written": false,
 			"titleEn": "Chinese Parents",
 			"nameZh": "中国式家长",
 			"year": 2020,
@@ -2585,7 +2552,6 @@
 		},
 		{
 			"slug": "g-fat-princess-adventures",
-			"written": false,
 			"titleEn": "Fat Princess Adventures",
 			"nameZh": null,
 			"year": 2015,
@@ -2612,7 +2578,6 @@
 		},
 		{
 			"slug": "g-counter-strike-2",
-			"written": false,
 			"titleEn": "Counter-Strike 2",
 			"nameZh": "反恐精英2",
 			"year": 2023,
@@ -2647,7 +2612,6 @@
 		},
 		{
 			"slug": "g-erica",
-			"written": false,
 			"titleEn": "Erica",
 			"nameZh": null,
 			"year": 2019,
@@ -2674,7 +2638,6 @@
 		},
 		{
 			"slug": "g-rise-of-the-tomb-raider",
-			"written": false,
 			"titleEn": "Rise of the Tomb Raider",
 			"nameZh": "古墓丽影：崛起",
 			"year": 2015,
@@ -2709,7 +2672,6 @@
 		},
 		{
 			"slug": "g-balatro",
-			"written": false,
 			"titleEn": "Balatro",
 			"nameZh": "小丑牌",
 			"year": 2024,
@@ -2764,7 +2726,6 @@
 		},
 		{
 			"slug": "g-journey",
-			"written": false,
 			"titleEn": "Journey",
 			"nameZh": "风之旅人",
 			"year": 2012,
@@ -2791,7 +2752,6 @@
 		},
 		{
 			"slug": "g-chained-together",
-			"written": false,
 			"titleEn": "Chained Together",
 			"nameZh": "链在一起",
 			"year": 2024,
@@ -2826,7 +2786,6 @@
 		},
 		{
 			"slug": "g-we-were-here-together",
-			"written": false,
 			"titleEn": "We Were Here Together",
 			"nameZh": null,
 			"year": 2019,
@@ -2855,7 +2814,6 @@
 		},
 		{
 			"slug": "g-overcooked-all-you-can-eat",
-			"written": false,
 			"titleEn": "Overcooked! All You Can Eat",
 			"nameZh": "胡闹厨房：全都好吃",
 			"year": 2020,
@@ -2884,7 +2842,6 @@
 		},
 		{
 			"slug": "g-peak",
-			"written": false,
 			"titleEn": "PEAK",
 			"nameZh": null,
 			"year": 2025,
@@ -2924,7 +2881,6 @@
 		},
 		{
 			"slug": "g-naraka-bladepoint",
-			"written": false,
 			"titleEn": "Naraka: Bladepoint",
 			"nameZh": "永劫无间",
 			"year": 2021,
@@ -2953,7 +2909,6 @@
 		},
 		{
 			"slug": "g-watch-dogs-2",
-			"written": false,
 			"titleEn": "Watch Dogs 2",
 			"nameZh": "看门狗2",
 			"year": 2016,
@@ -2983,7 +2938,6 @@
 		},
 		{
 			"slug": "g-project-winter",
-			"written": false,
 			"titleEn": "Project Winter",
 			"nameZh": "冬日计划",
 			"year": 2021,
@@ -3012,7 +2966,6 @@
 		},
 		{
 			"slug": "g-a-way-out",
-			"written": false,
 			"titleEn": "A Way Out",
 			"nameZh": "逃出生天",
 			"year": 2018,
@@ -3039,7 +2992,6 @@
 		},
 		{
 			"slug": "g-dota-2",
-			"written": false,
 			"titleEn": "Dota 2",
 			"nameZh": "刀塔2",
 			"year": 2013,
@@ -3068,7 +3020,6 @@
 		},
 		{
 			"slug": "g-assassins-creed-odyssey",
-			"written": false,
 			"titleEn": "Assassin's Creed Odyssey",
 			"nameZh": "刺客信条：奥德赛",
 			"year": 2018,
@@ -3095,7 +3046,6 @@
 		},
 		{
 			"slug": "g-human-fall-flat",
-			"written": false,
 			"titleEn": "Human Fall Flat",
 			"nameZh": "人类一败涂地",
 			"year": 2016,
@@ -3124,7 +3074,6 @@
 		},
 		{
 			"slug": "g-titanfall-2",
-			"written": false,
 			"titleEn": "Titanfall 2",
 			"nameZh": "泰坦陨落2",
 			"year": 2016,
@@ -3157,7 +3106,6 @@
 		},
 		{
 			"slug": "g-astros-playroom",
-			"written": false,
 			"titleEn": "Astro's Playroom",
 			"nameZh": "宇宙机器人无线控制器使用指南",
 			"year": 2020,
@@ -3184,7 +3132,6 @@
 		},
 		{
 			"slug": "g-liars-bar",
-			"written": false,
 			"titleEn": "Liar's Bar",
 			"nameZh": "骗子酒馆",
 			"year": null,
@@ -3213,7 +3160,6 @@
 		},
 		{
 			"slug": "g-wo-long-fallen-dynasty",
-			"written": false,
 			"titleEn": "Wo Long: Fallen Dynasty",
 			"nameZh": "卧龙：苍天陨落",
 			"year": 2023,
@@ -3240,7 +3186,6 @@
 		},
 		{
 			"slug": "g-risk-of-rain-2",
-			"written": false,
 			"titleEn": "Risk of Rain 2",
 			"nameZh": "雨中冒险2",
 			"year": 2020,
@@ -3269,7 +3214,6 @@
 		},
 		{
 			"slug": "g-pummel-party",
-			"written": false,
 			"titleEn": "Pummel Party",
 			"nameZh": null,
 			"year": 2018,
@@ -3298,7 +3242,6 @@
 		},
 		{
 			"slug": "g-we-were-here",
-			"written": false,
 			"titleEn": "We Were Here",
 			"nameZh": null,
 			"year": 2021,
@@ -3328,7 +3271,6 @@
 		},
 		{
 			"slug": "g-to-the-moon",
-			"written": false,
 			"titleEn": "To the Moon",
 			"nameZh": "去月球",
 			"year": 2011,
@@ -3357,7 +3299,6 @@
 		},
 		{
 			"slug": "g-late-shift",
-			"written": false,
 			"titleEn": "Late Shift",
 			"nameZh": null,
 			"year": 2017,
@@ -3384,7 +3325,6 @@
 		},
 		{
 			"slug": "g-reanimal",
-			"written": false,
 			"titleEn": "REANIMAL",
 			"nameZh": null,
 			"year": 2026,
@@ -3413,7 +3353,6 @@
 		},
 		{
 			"slug": "g-cities-skylines",
-			"written": false,
 			"titleEn": "Cities: Skylines",
 			"nameZh": "城市：天际线",
 			"year": 2015,
@@ -3440,7 +3379,6 @@
 		},
 		{
 			"slug": "g-tom-clancys-rainbow-six-siege",
-			"written": false,
 			"titleEn": "Tom Clancy's Rainbow Six Siege",
 			"nameZh": "彩虹六号：围攻",
 			"year": 2015,
@@ -3469,7 +3407,6 @@
 		},
 		{
 			"slug": "g-tomb-raider",
-			"written": false,
 			"titleEn": "Tomb Raider",
 			"nameZh": "古墓丽影",
 			"year": 2013,
@@ -3498,7 +3435,6 @@
 		},
 		{
 			"slug": "g-assassins-creed-the-ezio-collection",
-			"written": false,
 			"titleEn": "Assassin's Creed The Ezio Collection",
 			"nameZh": "刺客信条：艾吉奥合集",
 			"year": 2016,
@@ -3525,7 +3461,6 @@
 		},
 		{
 			"slug": "g-watch-dogs-legion",
-			"written": false,
 			"titleEn": "Watch Dogs: Legion",
 			"nameZh": "看门狗：军团",
 			"year": 2020,
@@ -3552,7 +3487,6 @@
 		},
 		{
 			"slug": "g-cyberpunk-2077",
-			"written": false,
 			"titleEn": "Cyberpunk 2077",
 			"nameZh": "赛博朋克2077",
 			"year": 2020,
@@ -3591,7 +3525,6 @@
 		},
 		{
 			"slug": "g-resident-evil-resistance",
-			"written": false,
 			"titleEn": "Resident Evil Resistance",
 			"nameZh": "生化危机：抵抗",
 			"year": 2020,
@@ -3618,7 +3551,6 @@
 		},
 		{
 			"slug": "g-stick-fight-the-game",
-			"written": false,
 			"titleEn": "Stick Fight: The Game",
 			"nameZh": null,
 			"year": 2021,
@@ -3647,7 +3579,6 @@
 		},
 		{
 			"slug": "g-fast-food-simulator",
-			"written": false,
 			"titleEn": "Fast Food Simulator",
 			"nameZh": null,
 			"year": null,
@@ -3669,7 +3600,6 @@
 		},
 		{
 			"slug": "g-hover",
-			"written": false,
 			"titleEn": "Hover",
 			"nameZh": null,
 			"year": 2018,
@@ -3698,7 +3628,6 @@
 		},
 		{
 			"slug": "g-hitman",
-			"written": false,
 			"titleEn": "Hitman",
 			"nameZh": "杀手",
 			"year": 2016,
@@ -3727,7 +3656,6 @@
 		},
 		{
 			"slug": "g-party-animals",
-			"written": false,
 			"titleEn": "Party Animals",
 			"nameZh": "猛兽派对",
 			"year": 2023,
@@ -3756,7 +3684,6 @@
 		},
 		{
 			"slug": "g-moving-out-2",
-			"written": false,
 			"titleEn": "Moving Out 2",
 			"nameZh": "胡闹搬家2",
 			"year": 2023,
@@ -3785,7 +3712,6 @@
 		},
 		{
 			"slug": "g-one-night-stand",
-			"written": false,
 			"titleEn": "One Night Stand",
 			"nameZh": null,
 			"year": 2019,

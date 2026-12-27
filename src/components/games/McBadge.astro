@@ -36,4 +36,11 @@ const Tag = link && mc?.url ? 'a' : 'span';
 	.mc-word { display: flex; flex-direction: column; gap: 3px; font: 700 13px/1 'Bahnschrift', sans-serif; letter-spacing: .02em; }
 	.mc-word em { font-style: normal; font-size: 10px; letter-spacing: .14em; color: #ffcc34; }
 	a.mc-badge:hover { border-color: #ffcc34; }
+	@media (max-width: 640px) {
+		.is-lg { gap: 6px; padding: 3px 7px 3px 3px; }
+		.is-lg .mc-score { min-width: 34px; height: 34px; font-size: 18px; }
+		.is-lg .mc-logo { width: 20px; height: 20px; }
+		.mc-word { font-size: 11px; }
+		.mc-word em { font-size: 8px; }
+	}
 </style>

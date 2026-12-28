@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="488" viewBox="0 0 680 488" role="img" aria-labelledby="title desc">
+  <title id="title">首尔冠军赛各地图带哨卫的阵容比例</title>
+  <desc id="desc">《无畏契约》2024 全球冠军赛共 86 场单图，双方分别计数。日落之城 28 套阵容中有 28 套带哨卫，森寒冬港 24 套阵容中有 24 套带哨卫，隐世修所 18 套阵容中有 18 套带哨卫，亚海悬城 8 套阵容中有 8 套带哨卫，幽邃地窟 24 套阵容中有 21 套带哨卫，莲华古城 40 套阵容中有 32 套带哨卫，源工重镇 30 套阵容中有 7 套带哨卫。</desc>
+  <rect width="680" height="488" rx="10" fill="#f8f8f4"/>
+  <g font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" fill="#162d32">
+    <text x="23" y="43" font-weight="700" font-size="26">有多少队伍在这张地图上选了哨卫？</text>
+    <text x="24" y="77" font-size="18" fill="#4e6063">《无畏契约》2024 首尔全球冠军赛 · 86 场单图，双方分别计数</text>
+    <path d="M24 99H656" stroke="#c9d5cf"/>
+    <g font-size="17" fill="#526467">
+      <text x="24" y="128">地图</text><text x="137" y="128">带哨卫的阵容占比</text><text x="655" y="128" text-anchor="end">带哨卫 / 总数</text>
+    </g>
+    <g transform="translate(0 159)" font-size="21" fill="#162d32">
+      <text x="24" y="8">日落之城</text>
+      <rect x="137" y="-7" width="297" height="15" rx="2" fill="#e0e6e2"/>
+      <rect x="137" y="-7" width="297.00" height="15" rx="2" fill="#196b6c"/>
+      <text x="524" y="8" text-anchor="end" font-weight="700">100%</text>
+      <text x="655" y="8" text-anchor="end">28 / 28</text>
+    </g>
+    <g transform="translate(0 199)" font-size="21" fill="#162d32">
+      <text x="24" y="8">森寒冬港</text>
+      <rect x="137" y="-7" width="297" height="15" rx="2" fill="#e0e6e2"/>
+      <rect x="137" y="-7" width="297.00" height="15" rx="2" fill="#196b6c"/>
+      <text x="524" y="8" text-anchor="end" font-weight="700">100%</text>
+      <text x="655" y="8" text-anchor="end">24 / 24</text>
+    </g>
+    <g transform="translate(0 239)" font-size="21" fill="#162d32">
+      <text x="24" y="8">隐世修所</text>
+      <rect x="137" y="-7" width="297" height="15" rx="2" fill="#e0e6e2"/>
+      <rect x="137" y="-7" width="297.00" height="15" rx="2" fill="#196b6c"/>
+      <text x="524" y="8" text-anchor="end" font-weight="700">100%</text>
+      <text x="655" y="8" text-anchor="end">18 / 18</text>
+    </g>
+    <g transform="translate(0 279)" font-size="21" fill="#162d32">
+      <text x="24" y="8">亚海悬城</text>
+      <rect x="137" y="-7" width="297" height="15" rx="2" fill="#e0e6e2"/>
+      <rect x="137" y="-7" width="297.00" height="15" rx="2" fill="#196b6c"/>
+      <text x="524" y="8" text-anchor="end" font-weight="700">100%</text>
+      <text x="655" y="8" text-anchor="end">8 / 8</text>
+    </g>
+    <g transform="translate(0 319)" font-size="21" fill="#162d32">
+      <text x="24" y="8">幽邃地窟</text>
+      <rect x="137" y="-7" width="297" height="15" rx="2" fill="#e0e6e2"/>
+      <rect x="137" y="-7" width="259.88" height="15" rx="2" fill="#196b6c"/>
+      <text x="524" y="8" text-anchor="end" font-weight="700">87.5%</text>
+      <text x="655" y="8" text-anchor="end">21 / 24</text>
+    </g>
+    <g transform="translate(0 359)" font-size="21" fill="#162d32">
+      <text x="24" y="8">莲华古城</text>
+      <rect x="137" y="-7" width="297" height="15" rx="2" fill="#e0e6e2"/>
+      <rect x="137" y="-7" width="237.60" height="15" rx="2" fill="#196b6c"/>
+      <text x="524" y="8" text-anchor="end" font-weight="700">80.0%</text>
+      <text x="655" y="8" text-anchor="end">32 / 40</text>
+    </g>
+    <g transform="translate(0 399)" font-size="21" fill="#9a381c" font-weight="700">
+      <text x="24" y="8">源工重镇</text>
+      <rect x="137" y="-7" width="297" height="15" rx="2" fill="#e0e6e2"/>
+      <rect x="137" y="-7" width="69.30" height="15" rx="2" fill="#b44628"/>
+      <text x="524" y="8" text-anchor="end" font-weight="700">23.3%</text>
+      <text x="655" y="8" text-anchor="end">7 / 30</text>
+    </g>
+    <path d="M24 430H656" stroke="#c9d5cf"/>
+    <text x="24" y="463" font-size="17" fill="#4e6063">根据 VLR.gg 逐图阵容统计。同队重复使用相同阵容，按出场次数计。</text>
+  </g>
+</svg>

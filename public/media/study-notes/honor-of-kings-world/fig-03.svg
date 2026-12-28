@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="585" viewBox="0 0 980 585" role="img" aria-labelledby="title desc">
+  <title id="title">三款多人动作游戏的结构差异对照</title>
+  <desc id="desc">对比《王者荣耀世界》《不完全燃烧》《源初之结》在立项顺序、美术定位、协作思路、角色获取与当前检验阶段五个维度的差异。</desc>
+  <rect width="980" height="585" rx="12" fill="#f8f8f4"/>
+  <g font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" fill="#162d32">
+    <text x="28" y="42" font-size="24" font-weight="700">同样是“多人动作共斗”，三款产品站在完全不同的起点上</text>
+    <text x="28" y="70" font-size="15" fill="#4e6063">把公测大盘产品与早期测试项目放在同一张表里看，就能分清哪些是玩法问题，哪些是定位与漏斗差异</text>
+    <path d="M28 88H952" stroke="#c9d5cf" stroke-width="1.5"/>
+
+    <!-- Column headers -->
+    <rect x="28" y="102" width="122" height="42" rx="6" fill="#e8eeea"/>
+    <text x="89" y="128" text-anchor="middle" font-size="16" font-weight="700" fill="#2c4448">对比维度</text>
+
+    <rect x="160" y="102" width="256" height="42" rx="6" fill="#f5e6e0"/>
+    <text x="288" y="128" text-anchor="middle" font-size="16" font-weight="700" fill="#9a381c">《王者荣耀世界》（腾讯）</text>
+
+    <rect x="428" y="102" width="256" height="42" rx="6" fill="#e1f0ee"/>
+    <text x="556" y="128" text-anchor="middle" font-size="16" font-weight="700" fill="#155d5e">《不完全燃烧》（库洛）</text>
+
+    <rect x="696" y="102" width="256" height="42" rx="6" fill="#e5ecf4"/>
+    <text x="824" y="128" text-anchor="middle" font-size="16" font-weight="700" fill="#244b73">《源初之结》（米哈游）</text>
+
+    <!-- Row 1: IP与立项顺序 -->
+    <rect x="28" y="154" width="122" height="72" rx="6" fill="#eef2ef"/>
+    <text x="89" y="186" text-anchor="middle" font-size="15" font-weight="700">IP 与立项</text>
+    <text x="89" y="207" text-anchor="middle" font-size="13" fill="#4e6063">先有人还是先有玩法</text>
+
+    <rect x="160" y="154" width="256" height="72" rx="6" fill="#ffffff" stroke="#e4d6d0"/>
+    <text x="174" y="180" font-size="14" font-weight="700" fill="#9a381c">先有国民 MOBA 英雄清单</text>
+    <text x="174" y="201" font-size="13" fill="#32474b">背负十年老玩家人设与玩法记忆，</text>
+    <text x="174" y="218" font-size="13" fill="#32474b">需把峡谷英雄塞进动作框架。</text>
+
+    <rect x="428" y="154" width="256" height="72" rx="6" fill="#ffffff" stroke="#cfe2df"/>
+    <text x="442" y="180" font-size="14" font-weight="700" fill="#155d5e">先定高速共斗，再做新角色</text>
+    <text x="442" y="201" font-size="13" fill="#32474b">原创二次元 IP 无旧账，靠首场</text>
+    <text x="442" y="218" font-size="13" fill="#32474b">Boss 战与团队连携直接立人设。</text>
+
+    <rect x="696" y="154" width="256" height="72" rx="6" fill="#ffffff" stroke="#d0dce8"/>
+    <text x="710" y="180" font-size="14" font-weight="700" fill="#244b73">先定“可信奇幻”与多人框架</text>
+    <text x="710" y="201" font-size="13" fill="#32474b">原创跨文化神话世界，跳出二游</text>
+    <text x="710" y="218" font-size="13" fill="#32474b">舒适区，用写实管线重新立题。</text>
+
+    <!-- Row 2: 美术定位 -->
+    <rect x="28" y="236" width="122" height="72" rx="6" fill="#eef2ef"/>
+    <text x="89" y="268" text-anchor="middle" font-size="15" font-weight="700">美术与风格</text>
+    <text x="89" y="289" text-anchor="middle" font-size="13" fill="#4e6063">为什么会觉得土</text>
+
+    <rect x="160" y="236" width="256" height="72" rx="6" fill="#ffffff" stroke="#e4d6d0"/>
+    <text x="174" y="262" font-size="14" font-weight="700" fill="#9a381c">卡在风格化与写实的中间带</text>
+    <text x="174" y="283" font-size="13" fill="#32474b">沿用俯视角繁复装饰与大色块，</text>
+    <text x="174" y="300" font-size="13" fill="#32474b">拉到 3D 近景易显老网游质感。</text>
+
+    <rect x="428" y="236" width="256" height="72" rx="6" fill="#ffffff" stroke="#cfe2df"/>
+    <text x="442" y="262" font-size="14" font-weight="700" fill="#155d5e">明确走夸张高速二次元路线</text>
+    <text x="442" y="283" font-size="13" fill="#32474b">沿袭《战双》《鸣潮》动作审美，</text>
+    <text x="442" y="300" font-size="13" fill="#32474b">卖相精准聚焦核心二游受众。</text>
+
+    <rect x="696" y="236" width="256" height="72" rx="6" fill="#ffffff" stroke="#d0dce8"/>
+    <text x="710" y="262" font-size="14" font-weight="700" fill="#244b73">UE5 写实光影与油画质感</text>
+    <text x="710" y="283" font-size="13" fill="#32474b">强调外形、动作与设定合理可信，</text>
+    <text x="710" y="300" font-size="13" fill="#32474b">直面全球主机/PC 主流审美标准。</text>
+
+    <!-- Row 3: 多人协作解法 -->
+    <rect x="28" y="318" width="122" height="72" rx="6" fill="#eef2ef"/>
+    <text x="89" y="350" text-anchor="middle" font-size="15" font-weight="700">协作与分工</text>
+    <text x="89" y="371" text-anchor="middle" font-size="13" fill="#4e6063">怎么让不同人一起玩</text>
+
+    <rect x="160" y="318" width="256" height="72" rx="6" fill="#ffffff" stroke="#e4d6d0"/>
+    <text x="174" y="344" font-size="14" font-weight="700" fill="#9a381c">S2 强推单共鸣以拉清职责</text>
+    <text x="174" y="365" font-size="13" fill="#32474b">有举盾、残影助战等亮点，但前期</text>
+    <text x="174" y="382" font-size="13" fill="#32474b">进度分档严重，老友难随时同玩。</text>
+
+    <rect x="428" y="318" width="256" height="72" rx="6" fill="#ffffff" stroke="#cfe2df"/>
+    <text x="442" y="344" font-size="14" font-weight="700" fill="#155d5e">把坦克/辅助改造成动作爽点</text>
+    <text x="442" y="365" font-size="13" fill="#32474b">压制位主打正面弹反，喷火既能</text>
+    <text x="442" y="382" font-size="13" fill="#32474b">躲盾后也可滞空，留出操作变数。</text>
+
+    <rect x="696" y="318" width="256" height="72" rx="6" fill="#ffffff" stroke="#d0dce8"/>
+    <text x="710" y="344" font-size="14" font-weight="700" fill="#244b73">用职责分层消化难度差距</text>
+    <text x="710" y="365" font-size="13" fill="#32474b">爱硬核选近战格挡，怕压力选远</text>
+    <text x="710" y="382" font-size="13" fill="#32474b">程/治疗，绝大部分内容可单人玩。</text>
+
+    <!-- Row 4: 角色获取与社交阻力 -->
+    <rect x="28" y="400" width="122" height="68" rx="6" fill="#eef2ef"/>
+    <text x="89" y="430" text-anchor="middle" font-size="15" font-weight="700">商业化与组队</text>
+    <text x="89" y="451" text-anchor="middle" font-size="13" fill="#4e6063">补位有没有门槛</text>
+
+    <rect x="160" y="400" width="256" height="68" rx="6" fill="#ffffff" stroke="#e4d6d0"/>
+    <text x="174" y="426" font-size="14" font-weight="700" fill="#9a381c">重外观变现，受审美反噬大</text>
+    <text x="174" y="447" font-size="13" fill="#32474b">免费榜高但畅销榜滑坡快，定价与</text>
+    <text x="174" y="463" font-size="13" fill="#32474b">穿戴细节直接影响留存与转化。</text>
+
+    <rect x="428" y="400" width="256" height="68" rx="6" fill="#ffffff" stroke="#cfe2df"/>
+    <text x="442" y="426" font-size="14" font-weight="700" fill="#155d5e">线下试玩透露不靠抽卡拿角色</text>
+    <text x="442" y="447" font-size="13" fill="#32474b">避免“队里缺盾但朋友没抽到”的</text>
+    <text x="442" y="463" font-size="13" fill="#32474b">组队僵局（最终方案待公测确认）。</text>
+
+    <rect x="696" y="400" width="256" height="68" rx="6" fill="#ffffff" stroke="#d0dce8"/>
+    <text x="710" y="426" font-size="14" font-weight="700" fill="#244b73">官方明言免费解锁全角色</text>
+    <text x="710" y="447" font-size="13" fill="#32474b">与传统“抽卡三件套”解绑，主攻</text>
+    <text x="710" y="463" font-size="13" fill="#32474b">外观付费，保住小队随时补位自由。</text>
+
+    <!-- Row 5: 当前检验阶段 -->
+    <rect x="28" y="478" width="122" height="64" rx="6" fill="#eef2ef"/>
+    <text x="89" y="506" text-anchor="middle" font-size="15" font-weight="700">当前检验阶段</text>
+    <text x="89" y="527" text-anchor="middle" font-size="13" fill="#4e6063">受众漏斗差异</text>
+
+    <rect x="160" y="478" width="256" height="64" rx="6" fill="#fdf4f1" stroke="#dfb9ac"/>
+    <text x="174" y="504" font-size="14" font-weight="700" fill="#9a381c">已公测，直面国民级泛用户</text>
+    <text x="174" y="525" font-size="13" fill="#32474b">留存、社交断层与营收账单全公开。</text>
+
+    <rect x="428" y="478" width="256" height="64" rx="6" fill="#f1f8f7" stroke="#b6d6d1"/>
+    <text x="442" y="504" font-size="14" font-weight="700" fill="#155d5e">小规模保密测试 + 线下试玩</text>
+    <text x="442" y="525" font-size="13" fill="#32474b">精准动作受众筛选下口碑易偏高。</text>
+
+    <rect x="696" y="478" width="256" height="64" rx="6" fill="#f2f6fa" stroke="#bacce0"/>
+    <text x="710" y="504" font-size="14" font-weight="700" fill="#244b73">首曝与科隆展会试玩阶段</text>
+    <text x="710" y="525" font-size="13" fill="#32474b">长线养成负担与单多人平衡待验。</text>
+
+    <text x="28" y="568" font-size="13" fill="#526467">整理依据：截至 2026 年 12 月 28 日的官方公告、媒体试玩记录、主创问答与公开榜单信息。</text>
+  </g>
+</svg>

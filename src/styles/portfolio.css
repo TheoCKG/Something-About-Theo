@@ -121,7 +121,10 @@ html:has(.portfolio-shell), body:has(.portfolio-shell) { background: #0d0f0e; }
 .is-article .resume-markdown a { color: #d7ff3f; text-decoration: underline; overflow-wrap: anywhere; }
 .is-article .resume-markdown img { max-width: 100%; height: auto; display: block; margin: 28px auto 12px; background: #fff; }
 .is-article .resume-markdown figure { margin: 32px 0; }
-.is-article .resume-markdown figcaption { font-size: 12px; line-height: 1.7; color: #929d87; }
+.is-article .resume-markdown figure a { display: block; cursor: zoom-in; }
+.is-article .resume-markdown figure a::after { content: '查看原图 ↗'; float: right; margin: 10px 0 0 12px; font-size: 12px; line-height: 1.8; }
+.is-article .resume-markdown figure img { width: 100%; margin: 0; }
+.is-article .resume-markdown figcaption { margin-top: 10px; font-size: 13px; line-height: 1.7; color: #b5beaa; }
 .is-article .resume-markdown blockquote { background: #192015; border-left: 2px solid #9eb52e; border-radius: 0; font-weight: 400; padding: 12px 20px; }
 .is-article .resume-markdown table { display: block; max-width: 100%; overflow-x: auto; font-size: 13px; }
 .is-article .resume-markdown :is(th,td) { border-color: #30342d; padding: 10px 12px; min-width: 100px; }
@@ -270,10 +273,6 @@ html:has(.portfolio-shell), body:has(.portfolio-shell) { background: #0d0f0e; }
 .study-nav nav a + a { border-top: 1px solid var(--folio-line); }
 .study-nav nav a:hover { color: var(--folio-accent); }
 .game-series { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 16px; margin-bottom: 40px; }
-.is-breakdown .resume-markdown figure a { display: block; cursor: zoom-in; }
-.is-breakdown .resume-markdown figure a::after { content: '查看原图 ↗'; float: right; margin: 10px 0 0 12px; font-size: 12px; line-height: 1.8; }
-.is-breakdown .resume-markdown figure img { width: 100%; margin: 0; }
-.is-breakdown .resume-markdown figcaption { margin-top: 10px; font-size: 13px; color: #b5beaa; }
 .is-breakdown .resume-markdown table { border-collapse: collapse; font-size: 14px; line-height: 1.75; }
 .is-breakdown .resume-markdown th { background: #192015; }
 .is-breakdown .resume-markdown :is(th, td) { min-width: 8em; border: 1px solid #343b31; vertical-align: top; }

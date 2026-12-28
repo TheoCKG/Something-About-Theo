@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="552" viewBox="0 0 1040 552" role="img" aria-labelledby="title desc">
+  <title id="title">近战动作与射击的底层机制对照</title>
+  <desc id="desc">从单人 PvE 卖角色、空间覆盖与站位、多人集火干扰、以及上手与长线复用四个维度，对比近战动作与射击的结构差异。</desc>
+  <rect width="1040" height="552" rx="12" fill="#f8f8f4"/>
+  <g font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" fill="#162d32">
+    <text x="28" y="42" font-size="24" font-weight="700">同一套底层机制带来的两面结果：近战动作 vs 射击</text>
+    <text x="28" y="70" font-size="15" fill="#4e6063">近身动作互动与独立招式模组让动作游戏很适合在 PvE 里卖角色，到了多人大 DAU 玩法里却会处处增加摩擦</text>
+    <path d="M28 88H1012" stroke="#c9d5cf" stroke-width="1.5"/>
+
+    <!-- Column Headers -->
+    <rect x="28" y="102" width="144" height="42" rx="6" fill="#e8eeea"/>
+    <text x="100" y="128" text-anchor="middle" font-size="16" font-weight="700" fill="#2c4448">对比维度</text>
+
+    <rect x="184" y="102" width="408" height="42" rx="6" fill="#f5e6e0"/>
+    <text x="388" y="128" text-anchor="middle" font-size="16" font-weight="700" fill="#9a381c">近战动作（贴身交手 + 独立招式模组）</text>
+
+    <rect x="604" y="102" width="408" height="42" rx="6" fill="#e1f0ee"/>
+    <text x="808" y="128" text-anchor="middle" font-size="16" font-weight="700" fill="#155d5e">射击（远距离火力覆盖 + 通用枪械手感）</text>
+
+    <!-- Row 1: 角色展示与卖卡 -->
+    <rect x="28" y="154" width="144" height="84" rx="6" fill="#eef2ef"/>
+    <text x="100" y="191" text-anchor="middle" font-size="15" font-weight="700">角色展示与卖卡</text>
+    <text x="100" y="213" text-anchor="middle" font-size="13" fill="#4e6063">单人 / PvE 场景</text>
+
+    <rect x="184" y="154" width="408" height="84" rx="6" fill="#fffaf8" stroke="#dfb9ac"/>
+    <text x="198" y="180" font-size="14" font-weight="700" fill="#9a381c">优势明显：换一个角色就换一套操作手感</text>
+    <text x="198" y="202" font-size="13" fill="#32474b">· 玩家长时间操纵 3D 角色本体，试用十几秒就能感受到区别</text>
+    <text x="198" y="222" font-size="13" fill="#32474b">· 新角色还能通过配队改写老角色的出招方式（闲云+迪卢克）</text>
+
+    <rect x="604" y="154" width="408" height="84" rx="6" fill="#ffffff" stroke="#cfe2df"/>
+    <text x="618" y="180" font-size="14" font-weight="700" fill="#155d5e">受限于公平：角色体型与动作不能太夸张</text>
+    <text x="618" y="202" font-size="13" fill="#32474b">· 第一人称视野下本体露脸少，操作重心主要在枪械上</text>
+    <text x="618" y="222" font-size="13" fill="#32474b">· 外形动作要照顾对手瞄准公平（如 Apex 加宽恶灵判定）</text>
+
+    <!-- Row 2: 站位与空间控制 -->
+    <rect x="28" y="248" width="144" height="84" rx="6" fill="#eef2ef"/>
+    <text x="100" y="285" text-anchor="middle" font-size="15" font-weight="700">站位与控场</text>
+    <text x="100" y="307" text-anchor="middle" font-size="13" fill="#4e6063">守点 / 掩护 / 撤离</text>
+
+    <rect x="184" y="248" width="408" height="84" rx="6" fill="#ffffff" stroke="#e4d6d0"/>
+    <text x="198" y="274" font-size="14" font-weight="700" fill="#9a381c">想打人或拦人，往往必须人跟着贴上去</text>
+    <text x="198" y="296" font-size="13" fill="#32474b">· 对手在撤离区外反复拉扯时，追出去就会丢掉点位进度</text>
+    <text x="198" y="316" font-size="13" fill="#32474b">· 需要额外规则缓和（《永劫无间》离开撤离区 8 秒才重置）</text>
+
+    <rect x="604" y="248" width="408" height="84" rx="6" fill="#f4faf9" stroke="#9ec9c3"/>
+    <text x="618" y="274" font-size="14" font-weight="700" fill="#155d5e">站位与火力分离：留在点里也能管住几十米外</text>
+    <text x="618" y="296" font-size="13" fill="#32474b">· 人在二楼架住窗口，就能远程掩护楼下过街或撤离的队友</text>
+    <text x="618" y="316" font-size="13" fill="#32474b">· 关卡改一扇门就能改写多人博弈（零号大坝多开一路）</text>
+
+    <!-- Row 3: 多人集火与配合 -->
+    <rect x="28" y="342" width="144" height="84" rx="6" fill="#eef2ef"/>
+    <text x="100" y="379" text-anchor="middle" font-size="15" font-weight="700">多人集火与干扰</text>
+    <text x="100" y="401" text-anchor="middle" font-size="13" fill="#4e6063">第三人介入瞬间</text>
+
+    <rect x="184" y="342" width="408" height="84" rx="6" fill="#ffffff" stroke="#e4d6d0"/>
+    <text x="198" y="368" font-size="14" font-weight="700" fill="#9a381c">依赖硬直与反击窗口，第三人插手极易打乱节奏</text>
+    <text x="198" y="390" font-size="13" fill="#32474b">· 队友飞索补伤害，会把刚被振刀的敌人打偏致反击落空</text>
+    <text x="198" y="410" font-size="13" fill="#32474b">· 不加复仇和连续硬直保护（《荣耀战魂》），围殴又会失控</text>
+
+    <rect x="604" y="342" width="408" height="84" rx="6" fill="#f4faf9" stroke="#9ec9c3"/>
+    <text x="618" y="368" font-size="14" font-weight="700" fill="#155d5e">侧面补枪只扣血，很少破坏队友的击杀节奏</text>
+    <text x="618" y="390" font-size="13" fill="#32474b">· 子弹不会锁死对手动作，队友多角度集火天然收益更高</text>
+    <text x="618" y="410" font-size="13" fill="#32474b">· 但一旦焊死职责且爽感失衡（《守望先锋》），照样难匹配</text>
+
+    <!-- Row 4: 模式复用与老带新 -->
+    <rect x="28" y="436" width="144" height="80" rx="6" fill="#eef2ef"/>
+    <text x="100" y="471" text-anchor="middle" font-size="15" font-weight="700">复用与老带新</text>
+    <text x="100" y="493" text-anchor="middle" font-size="13" fill="#4e6063">拉新与长线日活</text>
+
+    <rect x="184" y="436" width="408" height="80" rx="6" fill="#ffffff" stroke="#e4d6d0"/>
+    <text x="198" y="462" font-size="14" font-weight="700" fill="#9a381c">隐性规矩多、对策学习重，PvE 反复刷本也更累</text>
+    <text x="198" y="484" font-size="13" fill="#32474b">· 老带新需叮嘱“振刀别钩”“蓝霸体别硬接”等大量细节</text>
+    <text x="198" y="504" font-size="13" fill="#32474b">· 日常素材本被迫引入一键扫荡，高难挑战才保留动作博弈</text>
+
+    <rect x="604" y="436" width="408" height="80" rx="6" fill="#f4faf9" stroke="#9ec9c3"/>
+    <text x="618" y="462" font-size="14" font-weight="700" fill="#155d5e">瞄准和架枪在爆破、吃鸡、搜打撤之间直接通用</text>
+    <text x="618" y="484" font-size="13" fill="#32474b">· 新手不懂物价也能帮老玩家架门，老带新极易快速上手</text>
+    <text x="618" y="504" font-size="13" fill="#32474b">· PvP 活人博弈自带局局变数，天然适合高频重复游玩</text>
+
+    <text x="28" y="538" font-size="13" fill="#526467">注：本图总结两种战斗基座的结构差异，产品实际日活还受市场供给、宣发资源和运营质量影响。</text>
+  </g>
+</svg>

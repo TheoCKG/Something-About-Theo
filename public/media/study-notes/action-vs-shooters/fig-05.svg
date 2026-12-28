@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="445" viewBox="0 0 980 445" role="img" aria-labelledby="title desc">
+  <title id="title">为什么 PvE 动作刷本比 PvP 射击重复游玩更累</title>
+  <desc id="desc">对比 PvP 射击对局、PvE 动作日常素材本与 PvE 动作高难挑战在操作消耗、对局变数和玩家体验上的差异。</desc>
+  <rect width="980" height="445" rx="12" fill="#f8f8f4"/>
+  <g font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" fill="#162d32">
+    <text x="28" y="42" font-size="24" font-weight="700">同样是每天重复玩，为什么 PvE 动作刷本比 PvP 射击更累？</text>
+    <text x="28" y="70" font-size="15" fill="#4e6063">决定疲劳感的不是按键总数，而是“单位时间的精力消耗”与“对局里还有没有新变数”是否匹配</text>
+    <path d="M28 88H952" stroke="#c9d5cf" stroke-width="1.5"/>
+
+    <!-- Card 1: PvP 射击 -->
+    <rect x="28" y="108" width="292" height="292" rx="10" fill="#f4faf9" stroke="#9ec9c3" stroke-width="1.5"/>
+    <rect x="28" y="108" width="292" height="44" rx="10" fill="#196b6c"/>
+    <rect x="28" y="136" width="292" height="16" fill="#196b6c"/>
+    <text x="174" y="137" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">PvP 射击对局（爆破 / 吃鸡 / 摸金）</text>
+    <text x="46" y="180" font-size="14" font-weight="700" fill="#155d5e">精力节奏：有张有弛</text>
+    <text x="46" y="202" font-size="13" fill="#32474b">搜物资、跑图、架点时可缓口气和</text>
+    <text x="46" y="220" font-size="13" fill="#32474b">朋友聊天，只在接敌瞬间拉满神经。</text>
+    <text x="46" y="252" font-size="14" font-weight="700" fill="#155d5e">对局变数：活人博弈局局不同</text>
+    <text x="46" y="274" font-size="13" fill="#32474b">同一张地图打一百把，对手站位、</text>
+    <text x="46" y="292" font-size="13" fill="#32474b">经济、安全区与战利品仍在变化。</text>
+    <rect x="44" y="314" width="260" height="68" rx="6" fill="#e1f0ee"/>
+    <text x="56" y="338" font-size="13" font-weight="700" fill="#155d5e">结果：重复游玩 = 核心乐趣本身</text>
+    <text x="56" y="360" font-size="13" fill="#2c4448">不需要额外逼玩家刷养成材料，</text>
+    <text x="56" y="376" font-size="13" fill="#2c4448">每天上线打几把就能撑起高日活。</text>
+
+    <!-- Card 2: PvE 动作日常素材本 -->
+    <rect x="344" y="108" width="292" height="292" rx="10" fill="#fffaf8" stroke="#dfb9ac" stroke-width="1.5"/>
+    <rect x="344" y="108" width="292" height="44" rx="10" fill="#a84426"/>
+    <rect x="344" y="136" width="292" height="16" fill="#a84426"/>
+    <text x="490" y="137" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">PvE 动作日常本（刷经验 / 驱动盘）</text>
+    <text x="362" y="180" font-size="14" font-weight="700" fill="#9a381c">精力节奏：全程需要手眼配合</text>
+    <text x="362" y="202" font-size="13" fill="#32474b">闪避、切人、打循环不能挂机放空，</text>
+    <text x="362" y="220" font-size="13" fill="#32474b">单位时间的操作与专注消耗都很高。</text>
+    <text x="362" y="252" font-size="14" font-weight="700" fill="#9a381c">对局变数：固定脚本毫无悬念</text>
+    <text x="362" y="274" font-size="13" fill="#32474b">第 30 天面对的还是同一波固定怪，</text>
+    <text x="362" y="292" font-size="13" fill="#32474b">练度溢出后只剩下机械按键打卡。</text>
+    <rect x="360" y="314" width="260" height="68" rx="6" fill="#f5e6e0"/>
+    <text x="372" y="338" font-size="13" font-weight="700" fill="#9a381c">结果：高操作消耗 × 零变数 = 最累</text>
+    <text x="372" y="360" font-size="13" fill="#4a2b22">《绝区零》2.5 上线以太电池一键</text>
+    <text x="372" y="376" font-size="13" fill="#4a2b22">扫荡素材本，正是切掉这段无聊打卡。</text>
+
+    <!-- Card 3: PvE 动作高难 / 共斗挑战 -->
+    <rect x="660" y="108" width="292" height="292" rx="10" fill="#f5f8fc" stroke="#bacce0" stroke-width="1.5"/>
+    <rect x="660" y="108" width="292" height="44" rx="10" fill="#2b5580"/>
+    <rect x="660" y="136" width="292" height="16" fill="#2b5580"/>
+    <text x="806" y="137" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">PvE 动作高难 / 肉鸽 / 多人共斗</text>
+    <text x="678" y="180" font-size="14" font-weight="700" fill="#244b73">精力节奏：高专注换高正反馈</text>
+    <text x="678" y="202" font-size="13" fill="#32474b">玩家主动选择高强度读招与凹分，</text>
+    <text x="678" y="220" font-size="13" fill="#32474b">操作门槛和成就感成正比。</text>
+    <text x="678" y="252" font-size="14" font-weight="700" fill="#244b73">对局变数：靠新 Boss、配队与队友</text>
+    <text x="678" y="274" font-size="13" fill="#32474b">换角色、换武器、刷词条构筑，或</text>
+    <text x="678" y="292" font-size="13" fill="#32474b">拉活人队友共斗来补足新鲜感。</text>
+    <rect x="676" y="314" width="260" height="68" rx="6" fill="#e5ecf4"/>
+    <text x="688" y="338" font-size="13" font-weight="700" fill="#244b73">出路：把日常养成和动作挑战切开</text>
+    <text x="688" y="360" font-size="13" fill="#22374d">素材交给一键获取，把真正值得动手</text>
+    <text x="688" y="376" font-size="13" fill="#22374d">的动作体验留给周常高难与新挑战。</text>
+
+    <text x="28" y="427" font-size="13" fill="#526467">参考事实：《绝区零》2.5 版本（「微光引灯时」）实装以太电池与实战模拟室、区域巡防一键完成（扫荡）功能。</text>
+  </g>
+</svg>

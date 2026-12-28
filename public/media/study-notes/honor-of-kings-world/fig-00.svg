@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="532" viewBox="0 0 980 532" role="img" aria-labelledby="title desc">
+  <title id="title">跨进度联机与队伍门槛三游对照</title>
+  <desc id="desc">对比《王者荣耀世界》《怪物猎人：世界/冰原》《对马岛之魂：奇谭模式》在跨进度联机、老带新收益、定位要求与为什么成立四个维度的差异。</desc>
+  <rect width="980" height="532" rx="12" fill="#f8f8f4"/>
+  <g font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" fill="#162d32">
+    <text x="28" y="42" font-size="24" font-weight="700">同样有进度与分工门槛，为什么《怪猎》和《对马岛奇谭》能成立？</text>
+    <text x="28" y="70" font-size="15" fill="#4e6063">重点不在“有没有门槛”，而在进度追赶有多快、老玩家回头带人图什么、以及定位是不是死绑抽卡或漫长养成</text>
+    <path d="M28 88H952" stroke="#c9d5cf" stroke-width="1.5"/>
+
+    <!-- Headers -->
+    <rect x="28" y="102" width="122" height="42" rx="6" fill="#e8eeea"/>
+    <text x="89" y="128" text-anchor="middle" font-size="16" font-weight="700" fill="#2c4448">对比维度</text>
+
+    <rect x="160" y="102" width="256" height="42" rx="6" fill="#f5e6e0"/>
+    <text x="288" y="128" text-anchor="middle" font-size="16" font-weight="700" fill="#9a381c">《王者荣耀世界》</text>
+
+    <rect x="428" y="102" width="256" height="42" rx="6" fill="#e1f0ee"/>
+    <text x="556" y="128" text-anchor="middle" font-size="16" font-weight="700" fill="#155d5e">《怪物猎人：世界 / 冰原》</text>
+
+    <rect x="696" y="102" width="256" height="42" rx="6" fill="#e5ecf4"/>
+    <text x="824" y="128" text-anchor="middle" font-size="16" font-weight="700" fill="#244b73">《对马岛之魂：奇谭模式》</text>
+
+    <!-- Row 1: 跨进度联机阻力 -->
+    <rect x="28" y="154" width="122" height="82" rx="6" fill="#eef2ef"/>
+    <text x="89" y="191" text-anchor="middle" font-size="15" font-weight="700">进度追赶</text>
+    <text x="89" y="212" text-anchor="middle" font-size="13" fill="#4e6063">与跨档联机</text>
+
+    <rect x="160" y="154" width="256" height="82" rx="6" fill="#ffffff" stroke="#e4d6d0"/>
+    <text x="174" y="179" font-size="14" font-weight="700" fill="#9a381c">多档切碎好友，回头打无收益</text>
+    <text x="174" y="201" font-size="13" fill="#32474b">第五档好友陪第二档新人过本，</text>
+    <text x="174" y="220" font-size="13" fill="#32474b">前期奖励已领过，全靠人情扶贫。</text>
+
+    <rect x="428" y="154" width="256" height="82" rx="6" fill="#ffffff" stroke="#cfe2df"/>
+    <text x="442" y="179" font-size="14" font-weight="700" fill="#155d5e">救难信号向下兼容，随时进房</text>
+    <text x="442" y="201" font-size="13" fill="#32474b">大师位 / 上位可一键支援低进度</text>
+    <text x="442" y="220" font-size="13" fill="#32474b">任务，不卡周常次数或档位锁。</text>
+
+    <rect x="696" y="154" width="256" height="82" rx="6" fill="#ffffff" stroke="#d0dce8"/>
+    <text x="710" y="179" font-size="14" font-weight="700" fill="#244b73">单一“气等级”衡量，追赶极快</text>
+    <text x="710" y="201" font-size="13" fill="#32474b">不卡繁琐主线和周常体力，老友</text>
+    <text x="710" y="220" font-size="13" fill="#32474b">带打几把生存就能快速追到 100 气。</text>
+
+    <!-- Row 2: 老带新动力 -->
+    <rect x="28" y="246" width="122" height="82" rx="6" fill="#eef2ef"/>
+    <text x="89" y="283" text-anchor="middle" font-size="15" font-weight="700">老带新动力</text>
+    <text x="89" y="304" text-anchor="middle" font-size="13" fill="#4e6063">老玩家图什么</text>
+
+    <rect x="160" y="246" width="256" height="82" rx="6" fill="#ffffff" stroke="#e4d6d0"/>
+    <text x="174" y="271" font-size="14" font-weight="700" fill="#9a381c">既缺独立激励，又缺操作变数</text>
+    <text x="174" y="293" font-size="13" fill="#32474b">老本打完只剩数值碾压，连老本</text>
+    <text x="174" y="312" font-size="13" fill="#32474b">低档位都很难排到活人队友。</text>
+
+    <rect x="428" y="246" width="256" height="82" rx="6" fill="#ffffff" stroke="#cfe2df"/>
+    <text x="442" y="271" font-size="14" font-weight="700" fill="#155d5e">发帮打票据 + 借机练副武器</text>
+    <text x="442" y="293" font-size="13" fill="#32474b">帮打给金/银龙人票据与专属挂件，</text>
+    <text x="442" y="312" font-size="13" fill="#32474b">老玩家还能顺手换把新武器练手。</text>
+
+    <rect x="696" y="246" width="256" height="82" rx="6" fill="#ffffff" stroke="#d0dce8"/>
+    <text x="710" y="271" font-size="14" font-weight="700" fill="#244b73">词条洗练 + 动作底子自带爽感</text>
+    <text x="710" y="293" font-size="13" fill="#32474b">带人刷生存照样掉素材洗构筑，</text>
+    <text x="710" y="312" font-size="13" fill="#32474b">且弹反架势砍杀本身足够过瘾。</text>
+
+    <!-- Row 3: 定位与补位门槛 -->
+    <rect x="28" y="338" width="122" height="82" rx="6" fill="#eef2ef"/>
+    <text x="89" y="375" text-anchor="middle" font-size="15" font-weight="700">定位与补位</text>
+    <text x="89" y="396" text-anchor="middle" font-size="13" fill="#4e6063">强制要求怎么扛</text>
+
+    <rect x="160" y="338" width="256" height="82" rx="6" fill="#ffffff" stroke="#e4d6d0"/>
+    <text x="174" y="363" font-size="14" font-weight="700" fill="#9a381c">强推单共鸣分工，单角空档明显</text>
+    <text x="174" y="385" font-size="13" fill="#32474b">拉清强攻/对抗/辅助定位，但部分</text>
+    <text x="174" y="404" font-size="13" fill="#32474b">旧角色切走副位后手感变干瘪。</text>
+
+    <rect x="428" y="338" width="256" height="82" rx="6" fill="#ffffff" stroke="#cfe2df"/>
+    <text x="442" y="363" font-size="14" font-weight="700" fill="#155d5e">无强制战法牧，14 种武器全平等</text>
+    <text x="442" y="385" font-size="13" fill="#32474b">四把太刀照样狩猎，广域化奶片</text>
+    <text x="442" y="404" font-size="13" fill="#32474b">和笛子只是锦上添花，绝不卡开局。</text>
+
+    <rect x="696" y="338" width="256" height="82" rx="6" fill="#ffffff" stroke="#d0dce8"/>
+    <text x="710" y="363" font-size="14" font-weight="700" fill="#244b73">四大职业全免费，奶妈也能砍爆</text>
+    <text x="710" y="385" font-size="13" fill="#32474b">强配合只留在终局 4 人大 Raid，</text>
+    <text x="710" y="404" font-size="13" fill="#32474b">浪人既能全队拉人，也能打高输出。</text>
+
+    <!-- Row 4: 受众预期 -->
+    <rect x="28" y="430" width="122" height="66" rx="6" fill="#eef2ef"/>
+    <text x="89" y="460" text-anchor="middle" font-size="15" font-weight="700">核心结论</text>
+    <text x="89" y="481" text-anchor="middle" font-size="13" fill="#4e6063">为什么成立/卡壳</text>
+
+    <rect x="160" y="430" width="256" height="66" rx="6" fill="#fdf4f1" stroke="#dfb9ac"/>
+    <text x="174" y="456" font-size="13" font-weight="700" fill="#9a381c">泛用户冲着轻社交来，却撞上硬</text>
+    <text x="174" y="476" font-size="13" fill="#32474b">分档与慢追赶，熟人局极易冷场。</text>
+
+    <rect x="428" y="430" width="256" height="66" rx="6" fill="#f1f8f7" stroke="#b6d6d1"/>
+    <text x="442" y="456" font-size="13" font-weight="700" fill="#155d5e">联机零门槛 + 奖励和玩法双激励，</text>
+    <text x="442" y="476" font-size="13" fill="#32474b">老玩家帮打自己也能玩得开心。</text>
+
+    <rect x="696" y="430" width="256" height="66" rx="6" fill="#f2f6fa" stroke="#bacce0"/>
+    <text x="710" y="456" font-size="13" font-weight="700" fill="#244b73">强门槛只放终局，追赶快且本篇</text>
+    <text x="710" y="476" font-size="13" fill="#32474b">玩家自带认同，免费附赠预期极宽。</text>
+
+    <text x="28" y="518" font-size="13" fill="#526467">参考机制：《怪物猎人：世界 冰原》Hunter Helper 系统、《对马岛之魂：奇谭模式》气等级与“伊代的试炼”奇袭规则。</text>
+  </g>
+</svg>

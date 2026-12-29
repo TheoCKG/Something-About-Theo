@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="540" viewBox="0 0 980 540" role="img" aria-labelledby="title desc">
+  <title id="title">D 牌、摸金与抽卡：三种随机机制的结构对照</title>
+  <desc id="desc">对比《金铲铲之战》D 牌、《三角洲行动》搜容器、二游抽卡在付出的赌注、开奖后改变的决策、代表性反例与去掉随机后的后果。</desc>
+  <rect width="980" height="540" rx="12" fill="#f8f8f4"/>
+  <g font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" fill="#162d32">
+    <text x="28" y="42" font-size="24" font-weight="700">同样让人上头，三种随机在游戏里干的是不同的活</text>
+    <text x="28" y="70" font-size="15" fill="#4e6063">判断随机性有多重要，看两件事：开奖前为了等结果放弃了什么，开奖后接下来的行动改了多少</text>
+    <path d="M28 88H952" stroke="#c9d5cf" stroke-width="1.5"/>
+
+    <!-- Column Headers -->
+    <rect x="28" y="102" width="122" height="42" rx="6" fill="#e8eeea"/>
+    <text x="89" y="128" text-anchor="middle" font-size="16" font-weight="700" fill="#2c4448">拆解维度</text>
+
+    <rect x="160" y="102" width="256" height="42" rx="6" fill="#e1f0ee"/>
+    <text x="288" y="128" text-anchor="middle" font-size="16" font-weight="700" fill="#155d5e">《金铲铲之战》D 牌</text>
+
+    <rect x="428" y="102" width="256" height="42" rx="6" fill="#f5e6e0"/>
+    <text x="556" y="128" text-anchor="middle" font-size="16" font-weight="700" fill="#9a381c">《三角洲行动》搜容器</text>
+
+    <rect x="696" y="102" width="256" height="42" rx="6" fill="#e5ecf4"/>
+    <text x="824" y="128" text-anchor="middle" font-size="16" font-weight="700" fill="#244b73">二游角色抽卡</text>
+
+    <!-- Row 1: 赌注 -->
+    <rect x="28" y="154" width="122" height="82" rx="6" fill="#eef2ef"/>
+    <text x="89" y="191" text-anchor="middle" font-size="15" font-weight="700">开奖前赌什么</text>
+    <text x="89" y="212" text-anchor="middle" font-size="13" fill="#4e6063">机会成本与周期</text>
+
+    <rect x="160" y="154" width="256" height="82" rx="6" fill="#ffffff" stroke="#cfe2df"/>
+    <text x="174" y="179" font-size="14" font-weight="700" fill="#155d5e">单局金币、利息与血量节奏</text>
+    <text x="174" y="201" font-size="13" fill="#32474b">D 空了会卡住利息、拖慢升人口，</text>
+    <text x="174" y="220" font-size="13" fill="#32474b">接下来好几个回合都要挨打掉血。</text>
+
+    <rect x="428" y="154" width="256" height="82" rx="6" fill="#ffffff" stroke="#e4d6d0"/>
+    <text x="442" y="179" font-size="14" font-weight="700" fill="#9a381c">停留时间、暴露位置与带出风险</text>
+    <text x="442" y="201" font-size="13" fill="#32474b">多绕一个箱子可能错失转移窗口，</text>
+    <text x="442" y="220" font-size="13" fill="#32474b">开过的箱子还会留线索给敌人。</text>
+
+    <rect x="696" y="154" width="256" height="82" rx="6" fill="#ffffff" stroke="#d0dce8"/>
+    <text x="710" y="179" font-size="14" font-weight="700" fill="#244b73">跨版本养成预算与现实货币</text>
+    <text x="710" y="201" font-size="13" fill="#32474b">押上攒了数周的抽数或真金白银，</text>
+    <text x="710" y="220" font-size="13" fill="#32474b">拿到的是跨越整个账号周期的资产。</text>
+
+    <!-- Row 2: 开奖后改变什么 -->
+    <rect x="28" y="246" width="122" height="82" rx="6" fill="#eef2ef"/>
+    <text x="89" y="283" text-anchor="middle" font-size="15" font-weight="700">开奖后改什么</text>
+    <text x="89" y="304" text-anchor="middle" font-size="13" fill="#4e6063">对玩法循环的作用</text>
+
+    <rect x="160" y="246" width="256" height="82" rx="6" fill="#ffffff" stroke="#cfe2df"/>
+    <text x="174" y="271" font-size="14" font-weight="700" fill="#155d5e">立刻给出下一道策略新题</text>
+    <text x="174" y="293" font-size="13" fill="#32474b">没刷到主力却来了过渡两星，买不</text>
+    <text x="174" y="312" font-size="13" fill="#32474b">买、转不转阵、何时停手全得重算。</text>
+
+    <rect x="428" y="246" width="256" height="82" rx="6" fill="#ffffff" stroke="#e4d6d0"/>
+    <text x="442" y="271" font-size="14" font-weight="700" fill="#9a381c">重塑整局后半程的攻防目标</text>
+    <text x="442" y="293" font-size="13" fill="#32474b">塞进安全箱敢回头找架打，塞不进</text>
+    <text x="442" y="312" font-size="13" fill="#32474b">可能立刻放弃劝架、绕路直奔撤离。</text>
+
+    <rect x="696" y="246" width="256" height="82" rx="6" fill="#ffffff" stroke="#d0dce8"/>
+    <text x="710" y="271" font-size="14" font-weight="700" fill="#244b73">改写长线规划、群里话题与预期</text>
+    <text x="710" y="293" font-size="13" fill="#32474b">不影响角色到手后的战斗玩法，但</text>
+    <text x="710" y="312" font-size="13" fill="#32474b">改变下个版本余粮和提前到手可能。</text>
+
+    <!-- Row 3: 去掉随机先丢什么 -->
+    <rect x="28" y="338" width="122" height="82" rx="6" fill="#eef2ef"/>
+    <text x="89" y="375" text-anchor="middle" font-size="15" font-weight="700">去掉随机之后</text>
+    <text x="89" y="396" text-anchor="middle" font-size="13" fill="#4e6063">最先消失的体验</text>
+
+    <rect x="160" y="338" width="256" height="82" rx="6" fill="#ffffff" stroke="#cfe2df"/>
+    <text x="174" y="363" font-size="14" font-weight="700" fill="#155d5e">临场变阵与留退路的深度缩水</text>
+    <text x="174" y="385" font-size="13" fill="#32474b">若想买哪张直接指定，无需留备选</text>
+    <text x="174" y="404" font-size="13" fill="#32474b">也不必换阵，极易滑向背板对局。</text>
+
+    <rect x="428" y="338" width="256" height="82" rx="6" fill="#ffffff" stroke="#e4d6d0"/>
+    <text x="442" y="363" font-size="14" font-weight="700" fill="#9a381c">冷门区翻身期待与逐格悬念消失</text>
+    <text x="442" y="385" font-size="13" fill="#32474b">开局全图明牌会让热点高度趋同，</text>
+    <text x="442" y="404" font-size="13" fill="#32474b">从“边摸边变”变成“按图索骥抢点”。</text>
+
+    <rect x="696" y="338" width="256" height="82" rx="6" fill="#ffffff" stroke="#d0dce8"/>
+    <text x="710" y="363" font-size="14" font-weight="700" fill="#244b73">提前出货惊喜与低预算博弈消失</text>
+    <text x="710" y="385" font-size="13" fill="#32474b">固定均价直售会让低票玩家完全无</text>
+    <text x="710" y="404" font-size="13" fill="#32474b">法博弈提前到手，晒欧谈资也归零。</text>
+
+    <!-- Row 4: 核心判断 -->
+    <rect x="28" y="430" width="122" height="72" rx="6" fill="#eef2ef"/>
+    <text x="89" y="462" text-anchor="middle" font-size="15" font-weight="700">核心位置</text>
+    <text x="89" y="483" text-anchor="middle" font-size="13" fill="#4e6063">随机承担的职责</text>
+
+    <rect x="160" y="430" width="256" height="72" rx="6" fill="#f1f8f7" stroke="#b6d6d1"/>
+    <text x="174" y="458" font-size="13" font-weight="700" fill="#155d5e">局内核心“出题机”</text>
+    <text x="174" y="479" font-size="13" fill="#32474b">每 D 一次都改变手牌与停手界线，</text>
+    <text x="174" y="496" font-size="13" fill="#32474b">只在“八差一等死”时退化为纯赌。</text>
+
+    <rect x="428" y="430" width="256" height="72" rx="6" fill="#fdf4f1" stroke="#dfb9ac"/>
+    <text x="442" y="458" font-size="13" font-weight="700" fill="#9a381c">风险评估的“变速器”</text>
+    <text x="442" y="479" font-size="13" fill="#32474b">出货瞬间把整支小队的风险承受度</text>
+    <text x="442" y="496" font-size="13" fill="#32474b">重新标定，把开箱和对抗绑成一体。</text>
+
+    <rect x="696" y="430" width="256" height="72" rx="6" fill="#f2f6fa" stroke="#bacce0"/>
+    <text x="710" y="458" font-size="13" font-weight="700" fill="#244b73">跨版本获取与资源分配阀</text>
+    <text x="710" y="479" font-size="13" fill="#32474b">不改动单局战斗操作，但直接牵动</text>
+    <text x="710" y="496" font-size="13" fill="#32474b">攒抽规划、保底止损与晒卡情绪。</text>
+
+    <text x="28" y="524" font-size="13" fill="#526467">整理自三类机制的核心循环拆解：同样带有“下一次可能更好”的紧张感，但随机与局内决策的耦合深度完全不在同一层。</text>
+  </g>
+</svg>

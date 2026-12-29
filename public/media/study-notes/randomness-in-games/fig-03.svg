@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="475" viewBox="0 0 980 475" role="img" aria-labelledby="title desc">
+  <title id="title">均价直售为什么不等价于抽卡，以及“上头”与“好玩”的两条轴</title>
+  <desc id="desc">左侧以 20/100 券概率分布对比 60 券固定直售说明均价相同但玩家体感完全不同；右侧区分“还想再点一次（想要）”与“整局体验满意（喜欢）”。</desc>
+  <rect width="980" height="475" rx="12" fill="#f8f8f4"/>
+  <g font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" fill="#162d32">
+    <text x="28" y="42" font-size="24" font-weight="700">两道容易算错的账：“均价直售等价论”与“上头等于好玩”</text>
+    <text x="28" y="70" font-size="15" fill="#4e6063">左图看同一均价如何改变不同预算玩家的体感；右图看为什么“停不下来”不等于“玩得开心”</text>
+    <path d="M28 88H952" stroke="#c9d5cf" stroke-width="1.5"/>
+
+    <!-- LEFT PANEL -->
+    <rect x="28" y="106" width="452" height="328" rx="10" fill="#ffffff" stroke="#c9d5cf" stroke-width="1.5"/>
+    <rect x="28" y="106" width="452" height="38" rx="10" fill="#244b73"/>
+    <rect x="28" y="130" width="452" height="14" fill="#244b73"/>
+    <text x="46" y="131" font-size="15" font-weight="700" fill="#ffffff">算术对照：平均成本都是 60 券，体验完全两码事</text>
+
+    <text x="46" y="168" font-size="12.5" fill="#4e6063">虚构对照：抽卡版（半数 20 券 / 半数 100 券）vs 固定 60 券直售</text>
+
+    <!-- Case 1: 40 tickets -->
+    <rect x="46" y="182" width="416" height="106" rx="8" fill="#f4f7fb" stroke="#cad7e6"/>
+    <text x="60" y="206" font-size="14" font-weight="700" fill="#244b73">玩家甲：手里只有 40 券（预算不足均价）</text>
+    <text x="60" y="230" font-size="13" fill="#155d5e" font-weight="700">抽卡版：</text>
+    <text x="118" y="230" font-size="13" fill="#32474b">仍有 50% 机会今天就提前把角色带回家。</text>
+    <text x="60" y="254" font-size="13" fill="#9a381c" font-weight="700">直售版：</text>
+    <text x="118" y="254" font-size="13" fill="#32474b">还差 20 券，100% 拿不到，门被彻底关死。</text>
+    <text x="60" y="276" font-size="12" fill="#526467">→ 失去的是“手头不宽裕也能搏一搏提前用上”的可能</text>
+
+    <!-- Case 2: 100 tickets -->
+    <rect x="46" y="300" width="416" height="118" rx="8" fill="#fdf6f3" stroke="#e4c5b8"/>
+    <text x="60" y="324" font-size="14" font-weight="700" fill="#9a381c">玩家乙：手里攒了 100 券（足够兜底）</text>
+    <text x="60" y="348" font-size="13" fill="#155d5e" font-weight="700">抽卡版：</text>
+    <text x="118" y="348" font-size="13" fill="#32474b">要么暴喜剩 80 券（下版本直接起飞），</text>
+    <text x="118" y="366" font-size="13" fill="#32474b">要么吃满保底归零，情绪和余粮大起大落。</text>
+    <text x="60" y="388" font-size="13" fill="#244b73" font-weight="700">直售版：</text>
+    <text x="118" y="388" font-size="13" fill="#32474b">稳稳剩 40 券，规划清晰，但毫无意外之喜。</text>
+    <text x="60" y="408" font-size="12" fill="#526467">→ 均价抹平了方差，也一并抹平了预算波动与社交谈资</text>
+
+    <!-- RIGHT PANEL -->
+    <rect x="500" y="106" width="452" height="328" rx="10" fill="#ffffff" stroke="#c9d5cf" stroke-width="1.5"/>
+    <rect x="500" y="106" width="452" height="38" rx="10" fill="#196b6c"/>
+    <rect x="500" y="130" width="452" height="14" fill="#196b6c"/>
+    <text x="518" y="131" font-size="15" font-weight="700" fill="#ffffff">体验拆解：“想要再点一次”与“玩完很满意”</text>
+
+    <!-- 2x2 Quadrant Grid -->
+    <line x1="726" y1="164" x2="726" y2="414" stroke="#b9c7c2" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <line x1="518" y1="286" x2="934" y2="286" stroke="#b9c7c2" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+    <!-- Axis Labels -->
+    <text x="726" y="159" text-anchor="middle" font-size="12" font-weight="700" fill="#155d5e">↑ 整局策略与回味高（喜欢 / Liking）</text>
+    <text x="726" y="428" text-anchor="middle" font-size="12" fill="#6b7b7e">↓ 回味弱 / 容易事后懊恼</text>
+    <text x="520" y="280" font-size="11.5" fill="#6b7b7e">← 冲动弱</text>
+    <text x="932" y="280" text-anchor="end" font-size="11.5" font-weight="700" fill="#9a381c">停不下来（想要 / Wanting）→</text>
+
+    <!-- Top-Left -->
+    <rect x="524" y="168" width="192" height="96" rx="8" fill="#f2f6fa" stroke="#c5d6e8"/>
+    <text x="536" y="190" font-size="13" font-weight="700" fill="#244b73">开局发新题，过程少赌博</text>
+    <text x="536" y="210" font-size="12" fill="#32474b">代表：《陷阵之志》</text>
+    <text x="536" y="229" font-size="12" fill="#4e6063">敌方攻击全明牌预告，</text>
+    <text x="536" y="246" font-size="12" fill="#4e6063">不靠赌暴击照样极耐玩。</text>
+
+    <!-- Top-Right -->
+    <rect x="736" y="168" width="194" height="96" rx="8" fill="#eef7f6" stroke="#a6d1ca"/>
+    <text x="748" y="190" font-size="13" font-weight="700" fill="#155d5e">既悬念拉满，又改写策略</text>
+    <text x="748" y="210" font-size="12" fill="#32474b">代表：中盘灵活 D 牌 /</text>
+    <text x="748" y="228" font-size="12" fill="#32474b">三角洲摸出大红选攻防</text>
+    <text x="748" y="246" font-size="12" fill="#4e6063">随机直接喂给下一步决策。</text>
+
+    <!-- Bottom-Left -->
+    <rect x="524" y="298" width="192" height="106" rx="8" fill="#f4f5f4" stroke="#d5dad8"/>
+    <text x="536" y="320" font-size="13" font-weight="700" fill="#526467">平铺直叙，缺变数也缺起伏</text>
+    <text x="536" y="341" font-size="12" fill="#4e6063">代表：毫无意外的固定</text>
+    <text x="536" y="359" font-size="12" fill="#4e6063">路线刷图、日常打卡</text>
+    <text x="536" y="378" font-size="12" fill="#6b7b7e">两三遍后就沦为机械重复。</text>
+
+    <!-- Bottom-Right -->
+    <rect x="736" y="298" width="194" height="106" rx="8" fill="#fdf4f1" stroke="#e4bfb2"/>
+    <text x="748" y="320" font-size="13" font-weight="700" fill="#9a381c">最上头，但几乎没决策</text>
+    <text x="748" y="341" font-size="12" fill="#32474b">代表：八张差一盲目空 D /</text>
+    <text x="748" y="359" font-size="12" fill="#32474b">为防命定值清零硬顶保底</text>
+    <text x="748" y="378" font-size="12" fill="#7a3520">强驱力未必带来高满意。</text>
+
+    <text x="28" y="456" font-size="13" fill="#526467">左图为虚构概率算术对照，用于说明均价直售掩盖的分布差异；右图呼应神经科学中“想要（Wanting）”与“喜欢（Liking）”的分离。</text>
+  </g>
+</svg>

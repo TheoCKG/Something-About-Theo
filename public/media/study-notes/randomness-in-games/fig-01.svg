@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="470" viewBox="0 0 980 470" role="img" aria-labelledby="title desc">
+  <title id="title">《三角洲行动》摸出大红之后：安全箱如何把整局拆成两条相反的路线</title>
+  <desc id="desc">展示搜容器触发检视、门外出现脚步声、开出同一件高价值物品后，因能否装入安全箱而分化出主动找架打与立刻绕路撤离两条相反决策。</desc>
+  <rect width="980" height="470" rx="12" fill="#f8f8f4"/>
+  <g font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" fill="#162d32">
+    <text x="28" y="42" font-size="24" font-weight="700">箱子开完，紧张感有时才刚开始：同一件大红的两种后半局</text>
+    <text x="28" y="70" font-size="15" fill="#4e6063">“物资越贵越保守”并不总是成立——关键变量在于，这件东西死了会不会掉</text>
+    <path d="M28 88H952" stroke="#c9d5cf" stroke-width="1.5"/>
+
+    <!-- Stage 1: Left Box -->
+    <rect x="28" y="138" width="210" height="224" rx="10" fill="#ffffff" stroke="#b8c9c2" stroke-width="1.5"/>
+    <rect x="28" y="138" width="210" height="38" rx="10" fill="#2c4448"/>
+    <rect x="28" y="160" width="210" height="16" fill="#2c4448"/>
+    <text x="133" y="163" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">1. 搜前与搜中</text>
+    <text x="44" y="204" font-size="14" font-weight="700" fill="#162d32">多绕走廊最后一个箱子</text>
+    <text x="44" y="226" font-size="13" fill="#32474b">• 队友已经往撤离点走</text>
+    <text x="44" y="246" font-size="13" fill="#32474b">• 逐格检索点亮，格子</text>
+    <text x="56" y="264" font-size="13" fill="#32474b">形状已经暗示有大货</text>
+    <text x="44" y="286" font-size="13" fill="#9a381c" font-weight="700">• 此时门外传来脚步声</text>
+    <text x="44" y="314" font-size="12.5" fill="#526467">此时压力来自“停留暴露”</text>
+    <text x="44" y="332" font-size="12.5" fill="#526467">以及“还没到手就可能白给”</text>
+
+    <!-- Arrow 1 -> 2 -->
+    <path d="M238 250 H272" stroke="#5b7370" stroke-width="2.5" fill="none"/>
+    <polygon points="272,244 284,250 272,256" fill="#5b7370"/>
+
+    <!-- Stage 2: Decision Node -->
+    <rect x="286" y="176" width="186" height="148" rx="10" fill="#fffaf2" stroke="#d4a45a" stroke-width="2"/>
+    <text x="379" y="210" text-anchor="middle" font-size="15" font-weight="700" fill="#8c5812">2. 物品揭晓：高价值大红</text>
+    <path d="M306 226 H452" stroke="#e5c896" stroke-width="1.2"/>
+    <text x="379" y="252" text-anchor="middle" font-size="14" font-weight="700" fill="#162d32">核心分水岭：</text>
+    <text x="379" y="276" text-anchor="middle" font-size="14" font-weight="700" fill="#8c5812">安全箱装得下吗？</text>
+    <text x="379" y="302" text-anchor="middle" font-size="12.5" fill="#526467">（且是否需要置换已有大货）</text>
+
+    <!-- Branch Top Arrow -->
+    <path d="M472 220 C505 220, 505 166, 536 166" stroke="#155d5e" stroke-width="2.5" fill="none"/>
+    <polygon points="534,160 546,166 534,172" fill="#155d5e"/>
+
+    <!-- Branch Bottom Arrow -->
+    <path d="M472 280 C505 280, 505 334, 536 334" stroke="#9a381c" stroke-width="2.5" fill="none"/>
+    <polygon points="534,328 546,334 534,340" fill="#9a381c"/>
+
+    <!-- Route A: Fits in Safe Box -->
+    <rect x="548" y="106" width="404" height="148" rx="10" fill="#f1f8f7" stroke="#8fc0b9" stroke-width="1.5"/>
+    <rect x="548" y="106" width="404" height="36" rx="10" fill="#196b6c"/>
+    <rect x="548" y="128" width="404" height="14" fill="#196b6c"/>
+    <text x="566" y="130" font-size="15" font-weight="700" fill="#ffffff">路线 A：安全箱有空位，立刻锁进安全箱</text>
+    <text x="566" y="168" font-size="14" font-weight="700" fill="#155d5e">心理变化：本局底薪已经稳了，不再怕亏本</text>
+    <text x="566" y="192" font-size="13" fill="#32474b">• 刚才检索时最怕被打断，放进安全箱的瞬间压力骤降</text>
+    <text x="566" y="212" font-size="13" fill="#32474b">• 接下来反而更敢回头接架、听枪声劝架，追求更高上限</text>
+    <text x="566" y="236" font-size="13" font-weight="700" fill="#155d5e">结果：开出大货 → 反而把队伍推向更激进的 PvP 对抗</text>
+
+    <!-- Route B: Does NOT fit in Safe Box -->
+    <rect x="548" y="272" width="404" height="148" rx="10" fill="#fdf4f1" stroke="#dfb9ac" stroke-width="1.5"/>
+    <rect x="548" y="272" width="404" height="36" rx="10" fill="#a84426"/>
+    <rect x="548" y="294" width="404" height="14" fill="#a84426"/>
+    <text x="566" y="296" font-size="15" font-weight="700" fill="#ffffff">路线 B：安全箱装不下，或里面已有更贵的货</text>
+    <text x="566" y="334" font-size="14" font-weight="700" fill="#9a381c">心理变化：大红裸露在背包里，每多留一秒都是高风险</text>
+    <text x="566" y="358" font-size="13" fill="#32474b">• 原定去劝架、清剩余房间的计划当场作废，重算撤离路线</text>
+    <text x="566" y="378" font-size="13" fill="#32474b">• 避开常规热点通道，哪怕绕远路也要确保平安把货带出去</text>
+    <text x="566" y="402" font-size="13" font-weight="700" fill="#9a381c">结果：开出大货 → 真正的紧张感从“合上箱子那一刻”才开始</text>
+
+    <text x="28" y="450" font-size="13" fill="#526467">机制推演示意：在搜打撤里，摸金随机性的价值不仅在于点亮格子的瞬间惊喜，更在于它随时改写“接下来是打还是撤”的局内目标。</text>
+  </g>
+</svg>

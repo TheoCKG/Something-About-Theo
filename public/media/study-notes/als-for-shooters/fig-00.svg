@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="546" viewBox="0 0 980 546" role="img" aria-labelledby="title desc">
+  <title id="title">ALS 横移双胸向与反向瞬间跟枪误判原理示意图</title>
+  <desc id="desc">上半部分俯视对比同样向左移动时胸口朝左前迈与胸口朝右倒步两种姿态；下半部分展示反复按 A/D 反向瞬间根部速度已切向右移但胸口仍保留旧朝向的误导过程。</desc>
+  <rect width="980" height="546" rx="12" fill="#f8f8f4"/>
+  <g font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" fill="#162d32">
+    <text x="28" y="42" font-size="24" font-weight="700">同样向左横移，为什么对手看着“移动很怪”？（原理示意图）</text>
+    <text x="28" y="70" font-size="15" fill="#4e6063">站在正面对枪的观察者视角（屏幕上均以你的左右为准）：速度方向相同，胸口与脚步却可能出现两套信号</text>
+    <path d="M28 88H952" stroke="#c9d5cf" stroke-width="1.5"/>
+
+    <!-- TOP ROW: Two leftward strafe poses -->
+    <!-- Card Left: Pose A -->
+    <rect x="28" y="106" width="452" height="188" rx="10" fill="#ffffff" stroke="#b9d4cf" stroke-width="1.5"/>
+    <rect x="28" y="106" width="452" height="36" rx="10" fill="#196b6c"/>
+    <rect x="28" y="128" width="452" height="14" fill="#196b6c"/>
+    <text x="46" y="130" font-size="15" font-weight="700" fill="#ffffff">情况 A：直接向左横移（前迈横移，胸口偏向左）</text>
+
+    <!-- Diagram A (top-down figure moving left) -->
+    <g transform="translate(152, 222)">
+      <!-- Movement Arrow (Left) -->
+      <path d="M40 0 H-76" stroke="#196b6c" stroke-width="4" fill="none"/>
+      <polygon points="-74,-8 -92,0 -74,8" fill="#196b6c"/>
+      <text x="-48" y="-22" text-anchor="middle" font-size="12.5" font-weight="700" fill="#155d5e">实际速度：向左</text>
+      <!-- Torso / Shoulders angled toward front-left (rotated +32 deg clockwise -> down-left) -->
+      <g transform="rotate(32)">
+        <rect x="-26" y="-10" width="52" height="20" rx="10" fill="#2c4448"/>
+        <circle cx="0" cy="0" r="10" fill="#e1f0ee" stroke="#162d32" stroke-width="2"/>
+        <!-- Chest forward arrow -->
+        <path d="M0 10 V36" stroke="#d97706" stroke-width="3"/>
+        <polygon points="-6,34 0,44 6,34" fill="#d97706"/>
+      </g>
+      <text x="-52" y="54" font-size="12" font-weight="700" fill="#b45309">胸口朝左前，双腿前迈</text>
+    </g>
+
+    <text x="274" y="176" font-size="13.5" font-weight="700" fill="#155d5e">对手读到的信号：</text>
+    <text x="274" y="198" font-size="13" fill="#32474b">• 胸口偏左 + 脚步朝左前跨出</text>
+    <text x="274" y="218" font-size="13" fill="#32474b">• 身体朝向与实际位移大致顺向</text>
+    <text x="274" y="242" font-size="12.5" fill="#526467">按 ALS 局部速度分解示意：</text>
+    <text x="274" y="260" font-size="12.5" fill="#526467">角色偏左 30° 时，混合权重约含</text>
+    <text x="274" y="278" font-size="12.5" font-weight="700" fill="#155d5e">36.6% 前进 + 63.4% 左移</text>
+
+    <!-- Card Right: Pose B -->
+    <rect x="500" y="106" width="452" height="188" rx="10" fill="#ffffff" stroke="#e2bfb3" stroke-width="1.5"/>
+    <rect x="500" y="106" width="452" height="36" rx="10" fill="#a84426"/>
+    <rect x="500" y="128" width="452" height="14" fill="#a84426"/>
+    <text x="518" y="130" font-size="15" font-weight="700" fill="#ffffff">情况 B：带前序记忆的向左横移（倒步横移，胸口偏向右）</text>
+
+    <!-- Diagram B (top-down figure moving left, chest facing right-front) -->
+    <g transform="translate(624, 222)">
+      <!-- Movement Arrow (Left) -->
+      <path d="M40 0 H-76" stroke="#196b6c" stroke-width="4" fill="none"/>
+      <polygon points="-74,-8 -92,0 -74,8" fill="#196b6c"/>
+      <text x="-48" y="-22" text-anchor="middle" font-size="12.5" font-weight="700" fill="#155d5e">实际速度：同样向左</text>
+      <!-- Torso / Shoulders angled toward front-right (rotated -32 deg counter-clockwise -> down-right) -->
+      <g transform="rotate(-32)">
+        <rect x="-26" y="-10" width="52" height="20" rx="10" fill="#7c2d12"/>
+        <circle cx="0" cy="0" r="10" fill="#f5e6e0" stroke="#7c2d12" stroke-width="2"/>
+        <!-- Chest forward arrow -->
+        <path d="M0 10 V36" stroke="#dc2626" stroke-width="3"/>
+        <polygon points="-6,34 0,44 6,34" fill="#dc2626"/>
+      </g>
+      <text x="-38" y="54" font-size="12" font-weight="700" fill="#9a381c">胸口偏右前，双腿向后倒</text>
+    </g>
+
+    <text x="744" y="176" font-size="13.5" font-weight="700" fill="#9a381c">对手读到的信号：</text>
+    <text x="744" y="198" font-size="13" fill="#32474b">• 身体明明向左移，胸口却朝右</text>
+    <text x="744" y="218" font-size="13" fill="#32474b">• 轮廓和朝向与“往左走”打架</text>
+    <text x="744" y="242" font-size="12.5" fill="#526467">按同一套局部速度分解示意：</text>
+    <text x="744" y="260" font-size="12.5" fill="#526467">角色偏右 30° 时，混合权重变成</text>
+    <text x="744" y="278" font-size="12.5" font-weight="700" fill="#9a381c">36.6% 后退 + 63.4% 左移</text>
+
+    <!-- BOTTOM PANEL: Reversal moment timeline -->
+    <rect x="28" y="312" width="924" height="192" rx="10" fill="#ffffff" stroke="#c9d5cf" stroke-width="1.5"/>
+    <rect x="28" y="312" width="924" height="34" rx="10" fill="#244b73"/>
+    <rect x="28" y="332" width="924" height="14" fill="#244b73"/>
+    <text x="46" y="335" font-size="15" font-weight="700" fill="#ffffff">真正坑害跟枪的时刻：反复按 A / D 变向时，“速度换边”早于“胸口转身”</text>
+
+    <!-- Step 1 -->
+    <rect x="48" y="362" width="262" height="122" rx="8" fill="#f4f8f7" stroke="#c9dcd9"/>
+    <text x="64" y="386" font-size="14" font-weight="700" fill="#155d5e">T1：向左横移中</text>
+    <text x="64" y="410" font-size="13" fill="#32474b">• 根部速度：← 向左</text>
+    <text x="64" y="430" font-size="13" fill="#32474b">• 胸口朝向：↙ 朝左前</text>
+    <text x="64" y="456" font-size="12.5" fill="#526467">对手准星稳定往左跟枪</text>
+
+    <path d="M312 423 H344" stroke="#5b7370" stroke-width="2.5"/>
+    <polygon points="342,417 354,423 342,429" fill="#5b7370"/>
+
+    <!-- Step 2 (Danger) -->
+    <rect x="356" y="362" width="268" height="122" rx="8" fill="#fdf4f1" stroke="#dc8b72" stroke-width="1.8"/>
+    <text x="372" y="386" font-size="14" font-weight="700" fill="#9a381c">T2：刚切反向键（最误导的几帧）</text>
+    <text x="372" y="410" font-size="13" font-weight="700" fill="#155d5e">• 根部速度：→ 已经切向右移</text>
+    <text x="372" y="430" font-size="13" font-weight="700" fill="#9a381c">• 胸口朝向：↙ 仍保留朝左倒退</text>
+    <text x="372" y="454" font-size="12.5" fill="#7a3520">为防自己看抽搐而留的平滑缓冲，</text>
+    <text x="372" y="472" font-size="12.5" fill="#7a3520">让对手准星继续往左多追了一拍</text>
+
+    <path d="M626 423 H658" stroke="#5b7370" stroke-width="2.5"/>
+    <polygon points="656,417 668,423 656,429" fill="#5b7370"/>
+
+    <!-- Step 3 -->
+    <rect x="670" y="362" width="262" height="122" rx="8" fill="#f2f6fa" stroke="#c5d6e8"/>
+    <text x="686" y="386" font-size="14" font-weight="700" fill="#244b73">T3：退过两步后才完成转身</text>
+    <text x="686" y="410" font-size="13" fill="#32474b">• 根部速度：→ 向右</text>
+    <text x="686" y="430" font-size="13" fill="#32474b">• 胸口朝向：↘ 终于转到右前</text>
+    <text x="686" y="454" font-size="12.5" fill="#526467">对手发现时已经慢半拍，</text>
+    <text x="686" y="472" font-size="12.5" fill="#526467">刚拉回准星对方可能又反切了</text>
+
+    <text x="28" y="528" font-size="13" fill="#526467">注：本图为机制原理示意图，局部权重算例基于 ALS-Community v4.21 公开速度分解公式（瞄准正前、角色偏航 ±30° 假设）。</text>
+  </g>
+</svg>

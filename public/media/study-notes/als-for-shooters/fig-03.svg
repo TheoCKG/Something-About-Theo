@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="455" viewBox="0 0 980 455" role="img" aria-labelledby="title desc">
+  <title id="title">45° 斜跑 0.71 步幅滑脚几何原理与英雄动作组合拆解</title>
+  <desc id="desc">左侧展示前进与右移 50/50 直接混合导致步幅缩短至约 0.71 产生滑脚的原因；右侧展示多英雄与跑酷持枪组合带来的 48 种候选观察条件及共享/独立边界。</desc>
+  <rect width="980" height="455" rx="12" fill="#f8f8f4"/>
+  <g font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" fill="#162d32">
+    <text x="28" y="42" font-size="24" font-weight="700">两个隐蔽的工程问题：45° 斜跑滑脚与英雄个性“乘法爆炸”</text>
+    <text x="28" y="70" font-size="15" fill="#4e6063">左图看为什么四向动作直接混合需要斜向补偿；右图看为什么给不同英雄做个性走跑会把验收面迅速撑爆</text>
+    <path d="M28 88H952" stroke="#c9d5cf" stroke-width="1.5"/>
+
+    <!-- LEFT PANEL: 0.71 Geometry -->
+    <rect x="28" y="106" width="446" height="316" rx="10" fill="#ffffff" stroke="#c9d5cf" stroke-width="1.5"/>
+    <rect x="28" y="106" width="446" height="36" rx="10" fill="#244b73"/>
+    <rect x="28" y="128" width="446" height="14" fill="#244b73"/>
+    <text x="46" y="130" font-size="15" font-weight="700" fill="#ffffff">几何算例：为什么 45° 斜跑直混容易滑脚？</text>
+
+    <!-- Coordinate Plot -->
+    <g transform="translate(86, 342)">
+      <!-- Quarter circle radius = 150 -->
+      <path d="M 0 -150 A 150 150 0 0 1 150 0" fill="none" stroke="#196b6c" stroke-width="2" stroke-dasharray="5 4"/>
+      <!-- Axes -->
+      <line x1="0" y1="0" x2="0" y2="-165" stroke="#4e6063" stroke-width="2"/>
+      <polygon points="-5,-163 0,-175 5,-163" fill="#4e6063"/>
+      <line x1="0" y1="0" x2="170" y2="0" stroke="#4e6063" stroke-width="2"/>
+      <polygon points="168,-5 180,0 168,5" fill="#4e6063"/>
+
+      <!-- Labels on axes -->
+      <text x="-8" y="-154" text-anchor="end" font-size="12" font-weight="700" fill="#244b73">前进 (0, 1)</text>
+      <text x="150" y="20" text-anchor="middle" font-size="12" font-weight="700" fill="#244b73">右移 (1, 0)</text>
+      <text x="-10" y="16" font-size="12" fill="#526467">O</text>
+
+      <!-- Midpoint chord -->
+      <line x1="0" y1="-150" x2="150" y2="0" stroke="#b9c7c2" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+      <!-- Actual target vector length 1.0 at 45 deg: (106, -106) -->
+      <line x1="0" y1="0" x2="106" y2="-106" stroke="#196b6c" stroke-width="3" stroke-dasharray="4 3"/>
+      <circle cx="106" cy="-106" r="4.5" fill="#196b6c"/>
+      <text x="115" y="-110" font-size="12" font-weight="700" fill="#155d5e">角色实际步距 = 1.00</text>
+
+      <!-- Linear 50/50 blended vector: (75, -75), length 0.707 -->
+      <line x1="0" y1="0" x2="75" y2="-75" stroke="#a84426" stroke-width="4"/>
+      <circle cx="75" cy="-75" r="5" fill="#a84426"/>
+      <text x="84" y="-68" font-size="12.5" font-weight="700" fill="#9a381c">直混 (0.5, 0.5) ≈ 0.71</text>
+
+      <!-- Gap highlight -->
+      <rect x="148" y="-50" width="174" height="42" rx="6" fill="#fdf4f1" stroke="#e4bfb2"/>
+      <text x="158" y="-33" font-size="12" fill="#9a381c">脚扫得不够远，</text>
+      <text x="158" y="-16" font-size="12" fill="#9a381c">差出的 ~29% 看着像滑冰</text>
+    </g>
+
+    <text x="46" y="388" font-size="12.5" fill="#4e6063">简化算例：前进与右移各按 50% 线性混合，矢量长度缩到 0.71，</text>
+    <text x="46" y="407" font-size="12.5" fill="#4e6063">所以需要斜向缩放曲线或步幅补偿——但这和横移双胸向是两回事。</text>
+
+    <!-- RIGHT PANEL: Hero Multiplier & Split -->
+    <rect x="494" y="106" width="458" height="316" rx="10" fill="#ffffff" stroke="#c9d5cf" stroke-width="1.5"/>
+    <rect x="494" y="106" width="458" height="36" rx="10" fill="#196b6c"/>
+    <rect x="494" y="128" width="458" height="14" fill="#196b6c"/>
+    <text x="512" y="130" font-size="15" font-weight="700" fill="#ffffff">多英雄差异化：验收面按乘法膨胀，必须先划共享界线</text>
+
+    <!-- Formula Boxes -->
+    <rect x="512" y="156" width="422" height="58" rx="8" fill="#fdf4f1" stroke="#e4bfb2"/>
+    <text x="526" y="180" font-size="13.5" font-weight="700" fill="#9a381c">哪怕只算最小组合：</text>
+    <text x="526" y="201" font-size="12.5" fill="#32474b">2 英雄 × 3 持握 × 2 姿态 × 2 顺序 × 双视角 = <tspan font-weight="700" fill="#9a381c">48 种验收组合</tspan></text>
+
+    <!-- 3 Layers of Split -->
+    <rect x="512" y="228" width="134" height="132" rx="8" fill="#eef7f6" stroke="#a6d1ca"/>
+    <text x="579" y="252" text-anchor="middle" font-size="13.5" font-weight="700" fill="#155d5e">优先共享</text>
+    <text x="522" y="275" font-size="12" fill="#32474b">• 战斗时机与事件</text>
+    <text x="522" y="294" font-size="12" fill="#32474b">• 墙面接触阶段</text>
+    <text x="522" y="313" font-size="12" fill="#32474b">• 可命中范围</text>
+    <text x="522" y="332" font-size="12" fill="#32474b">• 基础脚步同步点</text>
+
+    <rect x="656" y="228" width="134" height="132" rx="8" fill="#f2f6fa" stroke="#bacce0"/>
+    <text x="723" y="252" text-anchor="middle" font-size="13.5" font-weight="700" fill="#244b73">保留个性</text>
+    <text x="666" y="275" font-size="12" fill="#32474b">• 闲置呼吸节奏</text>
+    <text x="666" y="294" font-size="12" fill="#32474b">• 非战斗走跑风格</text>
+    <text x="666" y="313" font-size="12" fill="#32474b">• 上身律动与力度</text>
+    <text x="666" y="332" font-size="12" fill="#32474b">• 规定幅度内起落</text>
+
+    <rect x="800" y="228" width="134" height="132" rx="8" fill="#fdf4f1" stroke="#e4bfb2"/>
+    <text x="867" y="252" text-anchor="middle" font-size="13.5" font-weight="700" fill="#9a381c">严管交接点</text>
+    <text x="810" y="275" font-size="12" fill="#32474b">• 个性跑进共享急停</text>
+    <text x="810" y="294" font-size="12" fill="#32474b">• 双手换弹转单手墙</text>
+    <text x="810" y="313" font-size="12" fill="#32474b">• 1P 镜头与 3P 头部</text>
+    <text x="810" y="332" font-size="12" fill="#32474b">• 离墙回枪关键帧</text>
+
+    <rect x="512" y="372" width="422" height="36" rx="6" fill="#eef2ef"/>
+    <text x="524" y="395" font-size="12" font-weight="700" fill="#162d32">检验法：加第二位英雄时，能否只改离墙收枪几帧而不动公共逻辑？</text>
+
+    <text x="28" y="440" font-size="13" fill="#526467">左图 0.71 为正交单位步幅线性插值的几何算例，说明斜向补偿的来由；右图 48 为候选验收场景数，而非必须手工制作的动画条数。</text>
+  </g>
+</svg>

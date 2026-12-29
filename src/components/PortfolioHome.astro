@@ -86,7 +86,7 @@ const stats = [
 					<div class="log-year"><strong>{job.start}</strong><span>{pad(i + 1)}</span></div>
 					<div class="log-main">
 						<p class="log-period">{job.start} - {job.end ?? t('至今', 'Present')}</p>
-						<h3>{job.org[lang]} · <span>{en ? job.project : `《${job.project}》项目`}</span></h3>
+						<h3>{job.org[lang]} · <span>{en ? job.project : `《${job.project}》`}</span></h3>
 						<p class="log-role">{job.position[lang]}</p>
 						<p class="job-project" lang="zh-CN">{job.summary}</p>
 						<ul class="dash-list" lang="zh-CN">

@@ -19,6 +19,7 @@ export const collections = {
 		schema: docsSchema({
 			extend: z.object({
 				category: z.string().optional(),
+				pubDate: z.coerce.date().optional(),
 				relatedGames: z.array(z.string()).optional(),
 			}),
 		}),
